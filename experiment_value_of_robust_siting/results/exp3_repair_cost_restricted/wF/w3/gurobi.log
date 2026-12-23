@@ -1,0 +1,57 @@
+
+Gurobi 13.0.2 (linux64) logging started Tue Dec  1 13:15:34 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3c__c03__ab6015a83ea2/extensive/gurobi.log"
+Set parameter Threads to value 8
+Set parameter TimeLimit to value 3.4692659754590131e+03
+Set parameter InfUnbdInfo to value 1
+Set parameter DualReductions to value 0
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 9.8 (Blue Onyx)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3.4692659754590131e+03
+DualReductions  0
+InfUnbdInfo  1
+Threads  8
+
+Optimize a model with 355543 rows, 79359 columns and 809281 nonzeros (Min)
+Model fingerprint: 0xa8eee67c
+Model has 117 linear objective coefficients
+Variable types: 79242 continuous, 117 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-09, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [6e-01, 1e+03]
+  RHS range        [9e-08, 2e+00]
+
+Presolve removed 319245 rows and 58026 columns
+Presolve time: 0.20s
+Presolved: 36298 rows, 21333 columns, 98802 nonzeros
+Variable types: 21325 continuous, 8 integer (0 binary)
+Performing another presolve...
+Presolve removed 9246 rows and 7194 columns
+Presolve time: 0.14s
+
+Root relaxation: objective 1.562131e+02, 9022 iterations, 0.43 seconds (0.49 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  156.21309    0    2          -  156.21309      -     -    1s
+H    0     0                    2136.0000000  156.21309  92.7%     -    1s
+H    0     0                    2135.0000000  156.21309  92.7%     -    1s
+H    0     0                     157.0000000  156.21309  0.50%     -    1s
+     0     0  156.21309    0    2  157.00000  156.21309  0.50%     -    1s
+
+Explored 1 nodes (9022 simplex iterations) in 1.19 seconds (1.30 work units)
+Thread count was 8 (of 128 available processors)
+
+Solution count 4: 157 157 2135 2136 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.570000000000e+02, best bound 1.570000000000e+02, gap 0.0000%
+
+User-callback calls 571, time in user-callback 0.04 sec

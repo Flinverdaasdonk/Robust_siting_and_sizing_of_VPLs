@@ -1,0 +1,137 @@
+
+Gurobi 13.0.2 (linux64) logging started Tue Dec  1 13:10:04 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3b__c34__1abe5c38080c/extensive/gurobi.log"
+Set parameter Threads to value 8
+Set parameter TimeLimit to value 3.4693681391682476e+03
+Set parameter InfUnbdInfo to value 1
+Set parameter DualReductions to value 0
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 9.8 (Blue Onyx)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3.4693681391682476e+03
+DualReductions  0
+InfUnbdInfo  1
+Threads  8
+
+Optimize a model with 356551 rows, 79359 columns and 813457 nonzeros (Min)
+Model fingerprint: 0x8c295fb3
+Model has 117 linear objective coefficients
+Variable types: 79242 continuous, 117 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-09, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [6e-01, 1e+03]
+  RHS range        [9e-08, 2e+00]
+
+Presolve removed 194459 rows and 36527 columns
+Presolve time: 0.67s
+Presolved: 162092 rows, 42832 columns, 395112 nonzeros
+Variable types: 42776 continuous, 56 integer (0 binary)
+
+Deterministic concurrent LP optimizer: primal and dual simplex (primal and dual model)
+Showing primal log only...
+
+Root relaxation presolved: 117548 rows, 87376 columns, 350568 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   12666    1.4124651e+04   3.266601e+02   1.122073e+11      5s
+   17274    1.8608302e+04   8.735119e+01   1.329063e+10     10s
+   22843    8.3394867e+03   6.048420e+00   2.017718e+09     15s
+   26495    4.2770277e+03   1.411043e-01   2.046543e+07     20s
+   27994    4.2617127e+03   5.164606e-02   6.149503e+07     26s
+   29074    4.2468728e+03   0.000000e+00   5.248233e+06     30s
+   30426    3.8676074e+03   0.000000e+00   4.471677e+07     35s
+   31666    3.5913258e+03   0.000000e+00   6.079202e+07     40s
+   32726    3.4303595e+03   0.000000e+00   1.308399e+06     45s
+   33896    3.2893175e+03   0.000000e+00   1.109018e+08     50s
+   35056    3.1639831e+03   0.000000e+00   1.256200e+08     55s
+   36176    3.0472843e+03   0.000000e+00   1.787904e+08     60s
+   37306    2.9325800e+03   0.000000e+00   4.013457e+05     65s
+   38356    2.8684253e+03   0.000000e+00   2.492120e+06     70s
+   39416    2.7959855e+03   0.000000e+00   2.082005e+06     75s
+   40366    2.7299371e+03   0.000000e+00   2.009721e+07     81s
+   41206    2.6544473e+03   0.000000e+00   9.654652e+06     85s
+   42176    1.7859928e+03   0.000000e+00   3.477319e+06     90s
+   43106    1.7285494e+03   0.000000e+00   2.121463e+06     95s
+   44016    1.6709020e+03   0.000000e+00   3.255100e+07    100s
+   44906    1.5932431e+03   0.000000e+00   1.831108e+07    105s
+   45896    1.5272053e+03   0.000000e+00   4.515573e+07    110s
+   46706    1.4651107e+03   0.000000e+00   7.768012e+07    115s
+   47666    1.4103111e+03   0.000000e+00   1.671919e+07    120s
+   48606    5.6695974e+02   0.000000e+00   5.362654e+06    125s
+   49636    4.6690178e+02   0.000000e+00   3.287266e+08    130s
+   50656    4.1899657e+02   0.000000e+00   2.807553e+07    135s
+   51726    3.7841666e+02   0.000000e+00   8.307881e+08    140s
+   52686    3.6618983e+02   0.000000e+00   2.852424e+06    146s
+   53616    3.5513223e+02   0.000000e+00   3.088030e+05    150s
+   54556    3.4724190e+02   0.000000e+00   7.279171e+05    155s
+   55466    3.3882498e+02   0.000000e+00   7.324562e+05    160s
+   56476    3.3024767e+02   0.000000e+00   8.040124e+06    166s
+   57286    3.2377568e+02   0.000000e+00   9.019221e+05    170s
+   58226    3.1596816e+02   0.000000e+00   4.631801e+06    175s
+   59196    3.0941726e+02   0.000000e+00   1.182858e+06    180s
+   60196    3.0209031e+02   0.000000e+00   3.578076e+05    186s
+   61006    2.9580211e+02   0.000000e+00   4.668318e+05    190s
+   61906    2.8891368e+02   0.000000e+00   1.959755e+06    195s
+   62736    2.8249253e+02   0.000000e+00   5.563011e+05    200s
+   63696    2.7562177e+02   0.000000e+00   1.086407e+06    206s
+   64506    2.7050748e+02   0.000000e+00   6.047144e+05    211s
+   65316    2.6505279e+02   0.000000e+00   5.468555e+05    215s
+   66176    2.6093222e+02   0.000000e+00   3.961073e+05    220s
+   67016    2.5643614e+02   0.000000e+00   1.889883e+05    225s
+   68056    2.5139515e+02   0.000000e+00   4.391928e+05    231s
+   69006    2.4693479e+02   0.000000e+00   2.443153e+05    236s
+   69946    2.4332250e+02   0.000000e+00   2.369972e+05    241s
+   70926    2.3923744e+02   0.000000e+00   1.625141e+07    246s
+   71776    2.3521322e+02   0.000000e+00   4.877684e+05    250s
+   72666    2.2994925e+02   0.000000e+00   3.629067e+06    255s
+   73706    2.2589780e+02   0.000000e+00   1.215352e+05    260s
+   74666    2.2181280e+02   0.000000e+00   4.411750e+05    265s
+   75706    2.1819334e+02   0.000000e+00   5.002013e+05    271s
+   76556    2.1580282e+02   0.000000e+00   3.262246e+05    275s
+   77626    2.1334854e+02   0.000000e+00   2.658444e+06    280s
+   78596    2.1095228e+02   0.000000e+00   2.575024e+07    285s
+   79566    2.0868908e+02   0.000000e+00   3.100205e+05    290s
+   80656    2.0555741e+02   0.000000e+00   4.375956e+06    295s
+   81626    2.0228120e+02   0.000000e+00   5.043186e+06    300s
+   82616    1.9930108e+02   0.000000e+00   5.509992e+04    305s
+   83636    1.9629019e+02   0.000000e+00   2.435872e+05    310s
+   84696    1.9316234e+02   0.000000e+00   2.962845e+05    315s
+   85726    1.9091810e+02   0.000000e+00   1.799463e+06    320s
+   86726    1.8851735e+02   0.000000e+00   1.510907e+05    325s
+   87716    1.8624572e+02   0.000000e+00   1.100600e+06    331s
+   88806    1.8330905e+02   0.000000e+00   2.372028e+05    336s
+Concurrent spin time: 7.09s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.594992e+02, 156396 iterations, 341.76 seconds (236.42 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  159.49916    0    4          -  159.49916      -     -  342s
+H    0     0                     162.0000000  159.49916  1.54%     -  343s
+     0     0  159.56941    0    4  162.00000  159.56941  1.50%     -  378s
+H    0     0                     160.0000000  159.56941  0.27%     -  381s
+     0     0  159.56941    0    4  160.00000  159.56941  0.27%     -  381s
+
+Cutting planes:
+  Gomory: 2
+
+Explored 1 nodes (156959 simplex iterations) in 381.41 seconds (278.75 work units)
+Thread count was 8 (of 128 available processors)
+
+Solution count 3: 160 160 162 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.600000000000e+02, best bound 1.600000000000e+02, gap 0.0000%
+
+User-callback calls 21277, time in user-callback 0.11 sec

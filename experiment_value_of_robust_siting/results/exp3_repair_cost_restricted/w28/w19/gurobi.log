@@ -1,0 +1,70 @@
+
+Gurobi 13.0.2 (linux64) logging started Tue Dec  1 17:08:33 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3c__c19__1cdc7b023c06/extensive/gurobi.log"
+Set parameter Threads to value 8
+Set parameter TimeLimit to value 3.4690392699167132e+03
+Set parameter InfUnbdInfo to value 1
+Set parameter DualReductions to value 0
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 9.8 (Blue Onyx)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3.4690392699167132e+03
+DualReductions  0
+InfUnbdInfo  1
+Threads  8
+
+Optimize a model with 356788 rows, 79359 columns and 814270 nonzeros (Min)
+Model fingerprint: 0x24181a2d
+Model has 117 linear objective coefficients
+Variable types: 79242 continuous, 117 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-09, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [6e-01, 1e+03]
+  RHS range        [9e-08, 2e+00]
+
+Presolve removed 307668 rows and 56000 columns
+Presolve time: 0.19s
+Presolved: 49120 rows, 23359 columns, 129920 nonzeros
+Variable types: 23348 continuous, 11 integer (0 binary)
+Performing another presolve...
+Presolve removed 6317 rows and 6249 columns
+Presolve time: 0.15s
+
+Deterministic concurrent LP optimizer: primal and dual simplex (primal and dual model)
+Showing primal log only...
+
+Root relaxation presolved: 29747 rows, 30166 columns, 94146 nonzeros
+
+Concurrent spin time: 0.01s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.692586e+02, 23141 iterations, 3.78 seconds (4.02 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  169.25856    0    5          -  169.25856      -     -    4s
+H    0     0                    5150.0000000  169.25856  96.7%     -    5s
+H    0     0                    5149.0000000  169.25856  96.7%     -    6s
+H    0     0                     171.0000000  169.25856  1.02%     -    7s
+H    0     0                     170.0000000  169.25856  0.44%     -    7s
+
+Cutting planes:
+  Gomory: 2
+  MIR: 52
+
+Explored 1 nodes (23141 simplex iterations) in 8.35 seconds (8.14 work units)
+Thread count was 8 (of 128 available processors)
+
+Solution count 5: 170 170 171 ... 5150
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.700000000000e+02, best bound 1.700000000000e+02, gap 0.0000%
+
+User-callback calls 2950, time in user-callback 0.04 sec

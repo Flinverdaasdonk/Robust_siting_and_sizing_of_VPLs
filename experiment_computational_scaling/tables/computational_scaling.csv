@@ -1,0 +1,13 @@
+grids,days,MonolithicCoupled,MonolithicDaywise,BDCoupled,BDDaywise
+1,7,"3,925","2,862",70,35
+1,14,"18,023","10,899",145,75
+1,28,no inc.,"43,249",332,211
+1,42,no inc.,no inc.,344,349
+2,7,no inc.,no inc.,"4,142","1,069"
+2,14,18.57%,no inc.,"3,019","2,655"
+2,28,no inc.,no inc.,"9,078","3,161"
+2,42,no inc.,no inc.,"8,087","4,478"
+3,7,no inc.,no inc.,"14,086","23,073"
+3,14,no inc.,no inc.,"24,260","20,731"
+3,28,OOM,OOM,7.07%,"53,992"
+3,42,OOM,OOM,no inc.,"41,423"

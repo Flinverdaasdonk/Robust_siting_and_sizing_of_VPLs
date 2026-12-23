@@ -1,0 +1,216 @@
+physics:
+  name: LinDistFlow_with_apparant_power
+  ensure_radial_grid: false
+  cycle_equations: linear_angle
+  phi_max: 0.174533
+  cycle_bound_multiple: null
+  v_squared_hard_lb: 0.5625
+  v_squared_hard_ub: 1.5625
+  lindistflow_voltage_correction: 0.0015_p.u.
+  apparent_power_facets: 16
+  approx_current_v_min: 0.95
+  apparent_power_limit_scale: 1.0
+  apparent_power_v_min: 0.95
+  include_cable_charging: false
+objective:
+  name: storage
+  C_base: 1000
+  max_units_per_node: 1000
+  max_units_total: null
+  verify_storage_siting: false
+  verify_storage_siting_detached: false
+  verify_on_continuously_coupled: false
+  verify_feasibility_via_pgm: false
+  use_soft_power_line_limits: null
+  use_current_line_limits: scale_existing_nominal_values=2_unscaled_slack_hops=2
+  use_node_voltage_limits: fixed_deviation_pu=0.05
+  weights:
+    w_sites: 0
+    w_voltage: 1
+    phase_one_slack_per_rating: grid_max
+    w_shedding: 0
+    w_loss: 0
+  use_continuous_sizes: false
+  extensive_infeasibility_params: false
+benders_callbacks:
+  name: benders_callbacks
+  root_node_cuts:
+    enabled: false
+    max_rounds: null
+  inout_cuts:
+    enabled: false
+    max_rounds: null
+    lam: 0.5
+  papadakos_cuts:
+    enabled: false
+    max_rounds: null
+    core_update: mean
+    core_weight: 0.5
+    core_alpha: 0.5
+extensive_callbacks:
+  name: extensive_callbacks
+  incumbent_log:
+    enabled: true
+    filename: incumbents.jsonl
+    record:
+      objective: true
+      best_objective: true
+      best_bound: true
+      runtime: true
+      work: true
+      gap: true
+solve:
+  scenarios:
+    provider: aoss.scenarios.providers.grid_and_load_scenarios
+    stable_merge_ids: true
+    nominal_grid_key: S3
+    missing_line_rating: neighbor_max
+    use_stochastic_grids: true
+    use_stochastic_profiles: false
+    sub_grid_coupling: joint
+    grid_variants:
+      S0:
+        switching_state: S0
+        probability: 0.25
+      S1:
+        switching_state: S1
+        probability: 0.25
+      S2:
+        switching_state: S2
+        probability: 0.25
+      S3:
+        switching_state: S3
+        probability: 0.25
+  switching_states:
+    S0:
+      S0: []
+      S1:
+      - 102-26
+      S2:
+      - 14-113
+      S3:
+      - 102-26
+      - 14-113
+  grid_names:
+  - S0
+  days: 0
+  day_indices:
+  - 0
+  - 9
+  - 26
+  - 35
+  - 52
+  - 61
+  - 78
+  - 87
+  - 104
+  - 113
+  - 130
+  - 139
+  - 156
+  - 165
+  - 182
+  - 191
+  - 209
+  - 217
+  - 235
+  - 243
+  - 261
+  - 269
+  - 287
+  - 295
+  - 313
+  - 322
+  - 339
+  - 348
+  every_nth: 4
+  scale_p: 1
+  scale_q: 1
+  profile_version: 2
+  merge_slackbusses: false
+  shrink_grid: false
+  zero_out_grid_capacitances: true
+  grid_transform: null
+  candidate_set:
+  - branches
+  - mid_series
+  - leafs
+  - source
+  not_candidate_set: []
+  candidate_every_nth: 0
+  block:
+    r: 1
+    consider_full_horizon_limits_via_additional_soc_timestep: true
+    ignore_every_nth_timestep_in_objective: 0
+    halffull_at_nth_index: 0
+    uncouple_capacity_every_nth_timestep: 24
+    use_virtual_cable_constraint: true
+    shedding_hard_ub: null
+    storage_device_has_reactive_power: true
+    storage_inverter_facets: 8
+  stochastic_enabled: true
+  scenario_subset: null
+  ood_scenarios: null
+  run_extensive: true
+  run_benders: false
+  pre_solve_feasibility_check: false
+  use_multiprocess: true
+  use_denoise_duals: false
+  storage_subproblem_robust_configs: null
+  n_workers: 32
+  time_limit: 86400.0
+  time_limit_margin: 120
+  extensive_gurobi_params: {}
+  fix_gamma_n: null
+  fix_C_max_kWh: null
+  gamma_n_starts: null
+  drop_costless_blocks:
+    enabled: false
+    tolerance: 1.0e-06
+    force_screen: false
+  benders_link_soc_across_days: false
+  partial_benders:
+    strategy: none
+    ids: []
+    score: solved_headroom
+    k_per_scenario: 1
+    unique_days: true
+    max_total_k: 1
+    weight_by_probability: true
+  theta_floors: false
+  theta_floor_source: solved
+  theta_ceilings: false
+  valid_inequalities:
+    enabled: false
+    families: auto
+    current_window_lengths:
+    - 1
+    - 2
+    - 4
+    - 8
+    - 24
+    max_rounds: 2
+    max_cuts_per_round: 2000
+    min_violation: 0.0001
+  check_socp_tightness: true
+  log_storage_schedules: false
+  post_benders_extensive_check: false
+  post_solve_redispatch:
+    enabled: false
+    time_limit: null
+    mip_gap: null
+  post_solve_pgm_objective_run:
+    enabled: false
+    zero_out_grid_capacitances: true
+  post_solve_exact_meshed_DistFlow_run:
+    enabled: false
+    time_limit: 1800
+    mip_gap: null
+    warm_start: pgm
+    improve_start_fraction: 0.3
+  min_gamma_n: null
+  max_gamma_n: null
+experiment:
+  name: gdss_S_d28_ext_u24
+  max_log_file_size_mb: 100
+  log_retention: all

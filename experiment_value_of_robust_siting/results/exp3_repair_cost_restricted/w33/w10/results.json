@@ -1,0 +1,191 @@
+{
+  "run_name": "tie_robustness_3c_c10",
+  "log_dir": "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3c__c10__800d42cfe81d",
+  "timestamp": "2026-12-01T14:51:12",
+  "objective_name": "storage",
+  "physics": "LinDistFlow_with_apparant_power",
+  "solve_method": "extensive",
+  "methods_run": [
+    "extensive"
+  ],
+  "termination_reason": "INFEASIBLE",
+  "status": 3,
+  "objective": null,
+  "bound": null,
+  "mip_gap": null,
+  "wall_time_s": 4.774,
+  "runtime_s": 0.22156906127929688,
+  "gamma_n": null,
+  "C_max": null,
+  "instance": {
+    "grids": [
+      "S0"
+    ],
+    "days": 4,
+    "day_indices": [
+      48,
+      105,
+      206,
+      253
+    ],
+    "n_timesteps": 96,
+    "n_scenarios": 1,
+    "scenario_subset": [
+      10
+    ],
+    "scenario_names": [
+      "grid=(c10)|load=nominal"
+    ],
+    "n_nodes": 117,
+    "n_candidate_nodes": 27,
+    "S_base_kW": 17173.631251911138,
+    "C_base_pu": 0.05822880352626162,
+    "C_base_kWh": 1000.0,
+    "max_units_total": null,
+    "max_units_per_node": 1000,
+    "use_continuous_sizes": false,
+    "merge_slackbusses": false,
+    "shrink_grid": false,
+    "zero_out_grid_capacitances": true,
+    "candidate_set": [
+      0,
+      2,
+      3,
+      8,
+      12,
+      13,
+      14,
+      15,
+      17,
+      19,
+      20,
+      21,
+      24,
+      32,
+      37,
+      46,
+      47,
+      57,
+      72,
+      86,
+      90,
+      92,
+      95,
+      97,
+      100,
+      101,
+      116
+    ],
+    "not_candidate_set": [],
+    "gamma_n_pinned": false,
+    "C_max_pinned_kWh": null,
+    "ell_bound_derivation": null,
+    "n_edges": 118,
+    "gamma_n_lower_bound": {
+      "0": 73,
+      "2": 3,
+      "3": 4,
+      "8": 1,
+      "12": 2,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "17": 1,
+      "19": 1,
+      "20": 1,
+      "21": 5,
+      "24": 1,
+      "32": 1,
+      "37": 2,
+      "46": 1,
+      "47": 2,
+      "57": 2,
+      "72": 1,
+      "86": 3,
+      "90": 2,
+      "92": 24,
+      "95": 1,
+      "97": 1,
+      "100": 1,
+      "101": 14,
+      "116": 2
+    }
+  },
+  "resolved": {
+    "theta_floors": false,
+    "theta_floor_source": "solved",
+    "theta_ceilings": false,
+    "halffull_at_nth_index": 0,
+    "consider_full_horizon_limits_via_additional_soc_timestep": true,
+    "benders_link_soc_across_days": false,
+    "w_sites": 0.0,
+    "current_line_limits": {
+      "spec": "scale_existing_nominal_values=2_unscaled_slack_hops=2",
+      "method": "nominal_scale",
+      "num_cable_types": null,
+      "per_grid": null,
+      "slack_nodes_exclusive": false,
+      "yields_hard_limit": false,
+      "nominal_scales": [
+        2.0
+      ],
+      "unscaled_slack_hops": 2,
+      "hard_multiple": null
+    },
+    "node_voltage_limits": {
+      "spec": "fixed_deviation_pu=0.05",
+      "method": "fixed",
+      "num_node_types": null,
+      "per_grid": null,
+      "deviation_pu": 0.05,
+      "yields_hard_limit": false,
+      "measured_at_v_ref": 1.0,
+      "v_hard_bound_source": "physics"
+    },
+    "lindistflow_voltage_correction": {
+      "mode": "fixed_lower",
+      "delta_abs_v_fixed_pu": 0.0015
+    }
+  },
+  "physics_swaps": [],
+  "pathways": [
+    {
+      "name": "objective=storage",
+      "status": "kept",
+      "note": "storage-ratings-and-feasibility.md",
+      "cert": null,
+      "why": "feasibility form, minimizes units subject to every DECLARED rating at its soft value. No certification script. Benders converged on LinDistFlow; on DistFlow it found NO incumbent in 900 s on C0 x 1 day where the extensive model takes 12 s -- use the extensive model there"
+    },
+    {
+      "name": "physics.lindistflow_voltage_correction",
+      "status": "kept",
+      "note": "lindistflow-voltage-correction.md",
+      "cert": null,
+      "why": "shifts LinDistFlow's band by its voltage gap to DistFlow, measured STORAGE-FREE (per node on both sides, or as one max on the lower side only), so the fleet's own losses are not what it corrects for; and it moves the model toward the RADIAL DistFlow, not toward the AC load flow the band was calibrated on, which on C0/R0 sits above both. per_node_both_sides on C0 x 1 day: 4 units with or without it, and its upper shift loosens a limit already sound at every dispatch"
+    }
+  ],
+  "solves": {
+    "extensive": {
+      "wall_time_s": 4.774,
+      "status": 3,
+      "status_name": "INFEASIBLE",
+      "sol_count": 0,
+      "runtime_s": 0.22156906127929688,
+      "objective": null,
+      "bound": null,
+      "mip_gap": null,
+      "objective_components": {},
+      "work": 0.3337191684278304,
+      "node_count": 0.0,
+      "iter_count": 0.0,
+      "bar_iter_count": 0.0,
+      "gamma_n": null,
+      "C_max": null
+    }
+  },
+  "stage_reached": "done",
+  "invalid_solves": {},
+  "post_solve": [],
+  "feasibility_check": null,
+  "error": null
+}

@@ -1,0 +1,73 @@
+
+Gurobi 13.0.2 (linux64) logging started Tue Dec  1 17:06:45 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3c__c17__1cdc7b023c06/extensive/gurobi.log"
+Set parameter Threads to value 8
+Set parameter TimeLimit to value 3.4693103344538249e+03
+Set parameter InfUnbdInfo to value 1
+Set parameter DualReductions to value 0
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 9.8 (Blue Onyx)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3.4693103344538249e+03
+DualReductions  0
+InfUnbdInfo  1
+Threads  8
+
+Optimize a model with 356788 rows, 79359 columns and 814270 nonzeros (Min)
+Model fingerprint: 0x257e2937
+Model has 117 linear objective coefficients
+Variable types: 79242 continuous, 117 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-09, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [6e-01, 1e+03]
+  RHS range        [9e-08, 2e+00]
+
+Presolve removed 308234 rows and 56580 columns
+Presolve time: 0.17s
+Presolved: 48554 rows, 22779 columns, 128020 nonzeros
+Variable types: 22768 continuous, 11 integer (0 binary)
+Performing another presolve...
+Presolve removed 4964 rows and 4900 columns
+Presolve time: 0.14s
+
+Deterministic concurrent LP optimizer: primal and dual simplex (primal and dual model)
+Showing primal log only...
+
+Root relaxation presolved: 31302 rows, 30167 columns, 98029 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   12332    1.7715418e+02   0.000000e+00   1.548340e+03      5s
+   17897    1.6231016e+02   0.000000e+00   0.000000e+00      9s
+   17897    1.6231016e+02   0.000000e+00   0.000000e+00      9s
+Concurrent spin time: 0.25s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.623081e+02, 31797 iterations, 8.94 seconds (10.60 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  162.30814    0    2          -  162.30814      -     -    9s
+H    0     0                    2152.0000000  162.30814  92.5%     -   10s
+H    0     0                    2151.0000000  162.30814  92.5%     -   11s
+H    0     0                     163.0000000  162.30814  0.42%     -   11s
+     0     0  162.30814    0    2  163.00000  162.30814  0.42%     -   11s
+
+Explored 1 nodes (31797 simplex iterations) in 11.61 seconds (13.99 work units)
+Thread count was 8 (of 128 available processors)
+
+Solution count 4: 163 163 2151 2152 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.630000000000e+02, best bound 1.630000000000e+02, gap 0.0000%
+
+User-callback calls 1897, time in user-callback 0.04 sec

@@ -1,0 +1,1442 @@
+
+Gurobi 13.0.2 (linux64) logging started Sat Dec 12 09:08:15 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/stochastic_siting_scaling_sweep/exp_1ext_u0_gdss_SR_d28_ext_u0_20261212_085436/extensive/gurobi.log"
+Set parameter Threads to value 32
+Set parameter TimeLimit to value 8.5466876520144753e+04
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 8.10 (Green Obsidian)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  8.5466876520144753e+04
+Threads  32
+
+Optimize a model with 72224964 rows, 16153356 columns and 164039930 nonzeros (Min)
+Model fingerprint: 0xccacaffe
+Model has 214 linear objective coefficients
+Variable types: 16153142 continuous, 214 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-09, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [6e-01, 1e+03]
+  RHS range        [7e-07, 2e+00]
+
+Presolve removed 0 rows and 0 columns (presolve time = 5s)...
+Presolve removed 0 rows and 1757952 columns (presolve time = 17s)...
+Presolve removed 4601998 rows and 1801102 columns (presolve time = 22s)...
+Presolve removed 5139670 rows and 2338774 columns (presolve time = 28s)...
+Presolve removed 5139670 rows and 2338774 columns (presolve time = 32s)...
+Presolve removed 5139670 rows and 2338774 columns (presolve time = 41s)...
+Presolve removed 20409924 rows and 2338916 columns (presolve time = 47s)...
+Presolve removed 20409924 rows and 6921540 columns (presolve time = 51s)...
+Presolve removed 20409924 rows and 6921540 columns (presolve time = 55s)...
+Presolve removed 23463396 rows and 9975012 columns (presolve time = 65s)...
+Presolve removed 23668708 rows and 9975012 columns (presolve time = 82s)...
+Presolve removed 23668772 rows and 9975076 columns (presolve time = 86s)...
+Presolve removed 24245604 rows and 9975076 columns (presolve time = 92s)...
+Presolve removed 24248732 rows and 9975076 columns (presolve time = 97s)...
+Presolve removed 24248732 rows and 9975076 columns (presolve time = 100s)...
+Presolve removed 24421036 rows and 9975076 columns (presolve time = 105s)...
+Presolve removed 24765224 rows and 9975076 columns (presolve time = 110s)...
+Presolve removed 24765224 rows and 9975076 columns (presolve time = 118s)...
+Presolve removed 24765224 rows and 9975076 columns (presolve time = 121s)...
+Presolve removed 24765224 rows and 9975076 columns (presolve time = 134s)...
+Presolve removed 24765224 rows and 9975076 columns (presolve time = 139s)...
+Presolve removed 24765224 rows and 9975076 columns (presolve time = 143s)...
+Presolve removed 24765224 rows and 9975076 columns (presolve time = 148s)...
+Presolve removed 47877832 rows and 9975076 columns (presolve time = 165s)...
+Presolve removed 47877832 rows and 9975076 columns (presolve time = 171s)...
+Presolve removed 47877832 rows and 9975076 columns (presolve time = 177s)...
+Presolve removed 47877832 rows and 9975076 columns (presolve time = 180s)...
+Presolve removed 47877832 rows and 9975076 columns (presolve time = 185s)...
+Presolve removed 47877832 rows and 9975076 columns (presolve time = 190s)...
+Presolve removed 47877832 rows and 9975076 columns (presolve time = 203s)...
+Presolve removed 47882756 rows and 9980000 columns (presolve time = 208s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 211s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 215s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 220s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 225s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 230s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 235s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 240s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 245s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 250s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 255s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 260s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 265s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 270s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 275s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 280s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 285s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 290s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 295s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 300s)...
+Presolve removed 48392320 rows and 10489564 columns (presolve time = 305s)...
+Presolve removed 48392704 rows and 10489564 columns (presolve time = 310s)...
+Presolve removed 48449372 rows and 10494940 columns (presolve time = 317s)...
+Presolve removed 48449372 rows and 10494940 columns (presolve time = 321s)...
+Presolve removed 48449372 rows and 10494940 columns (presolve time = 326s)...
+Presolve removed 48449372 rows and 10494940 columns (presolve time = 336s)...
+Presolve removed 48449372 rows and 10494940 columns (presolve time = 342s)...
+Presolve removed 48449372 rows and 10494940 columns (presolve time = 346s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 353s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 357s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 360s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 366s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 372s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 375s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 381s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 385s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 390s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 395s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 400s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 405s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 410s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 417s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 420s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 428s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 435s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 437s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 446s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 451s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 458s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 462s)...
+Presolve removed 48449500 rows and 10494940 columns (presolve time = 471s)...
+Presolve removed 48449500 rows and 10494940 columns
+Presolve time: 471.26s
+Presolved: 23775464 rows, 5658416 columns, 58742424 nonzeros
+Variable types: 5658344 continuous, 72 integer (0 binary)
+
+Deterministic concurrent LP optimizer: primal simplex, dual simplex, and barrier
+Showing barrier log only...
+
+Root barrier log...
+
+Elapsed ordering time = 5s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Ordering time: 23.38s
+
+Barrier statistics:
+ Dense cols : 72
+ Free vars  : 454272
+ AA' NZ     : 1.547e+08
+ Factor NZ  : 3.437e+08 (roughly 15.0 GB of memory)
+ Factor Ops : 2.338e+10 (roughly 1 second per iteration)
+ Threads    : 30
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.98819121e+04 -1.07249975e+07  1.09e+03 2.97e-04  1.14e+01   804s
+   1   3.49190431e+04 -7.16326962e+06  3.08e+02 1.02e-01  3.19e+00   810s
+   2   3.57695661e+04 -4.72966515e+06  2.85e+02 1.05e-02  2.30e+00   815s
+   3   5.16550563e+04 -2.93018734e+06  7.16e+01 1.71e-03  5.86e-01   823s
+   4   6.03309509e+04 -1.63038179e+06  6.35e-01 6.66e-05  6.05e-02   829s
+   5   3.28943475e+04 -4.88137445e+05  4.87e-02 5.23e-08  1.75e-02   834s
+   6   3.19834963e+04 -4.50273557e+05  4.64e-02 4.73e-08  1.62e-02   838s
+   7   2.63088877e+04 -3.77433051e+05  3.40e-02 3.89e-08  1.35e-02   843s
+   8   1.17018205e+04 -1.82865139e+05  5.12e-03 2.46e-08  6.49e-03   849s
+   9   5.02575495e+03 -2.26768720e+04  1.28e-03 1.45e-07  9.22e-04   857s
+  10   1.83411287e+03 -4.66976422e+03  4.09e-04 3.38e-07  2.16e-04   864s
+  11   1.19185419e+03 -2.25783900e+03  2.63e-04 3.70e-07  1.15e-04   869s
+  12   1.00014189e+03 -1.36945462e+03  2.18e-04 2.76e-07  7.88e-05   874s
+  13   5.11443124e+02 -9.78732000e+02  9.90e-05 2.01e-07  4.96e-05   881s
+  14   4.73749683e+02 -4.43802881e+02  8.99e-05 1.13e-07  3.05e-05   886s
+  15   2.99591723e+02 -3.02160220e+02  4.25e-05 1.20e-07  2.00e-05   893s
+  16   2.94405622e+02 -1.15273977e+02  4.14e-05 1.11e-07  1.36e-05   900s
+  17   2.38754779e+02 -1.30450338e+01  2.44e-05 1.19e-07  8.38e-06   907s
+  18   2.28130469e+02  5.17804315e+01  2.20e-05 1.19e-07  5.87e-06   915s
+  19   2.23056427e+02  5.94701762e+01  2.09e-05 1.51e-07  5.44e-06   923s
+  20   2.14213063e+02  7.32789146e+01  1.88e-05 2.33e-07  4.69e-06   931s
+  21   2.03167194e+02  8.92189031e+01  1.58e-05 1.81e-07  3.79e-06   945s
+  22   1.96713860e+02  1.01266690e+02  1.37e-05 1.48e-07  3.17e-06   956s
+  23   1.96139690e+02  1.03584697e+02  1.34e-05 1.42e-07  3.08e-06   964s
+  24   1.94108727e+02  1.10341158e+02  1.25e-05 1.61e-07  2.79e-06   975s
+  25   1.86359199e+02  1.38532644e+02  8.62e-06 1.71e-07  1.59e-06   987s
+  26   1.82476776e+02  1.54967978e+02  6.75e-06 1.42e-07  9.15e-07   998s
+  27   1.82416599e+02  1.56190728e+02  6.39e-06 1.39e-07  8.72e-07  1007s
+  28   1.81330142e+02  1.66823838e+02  5.99e-06 1.19e-07  4.83e-07  1020s
+  29   1.80172993e+02  1.72668903e+02  4.93e-06 9.46e-08  2.50e-07  1031s
+  30   1.79212966e+02  1.75398902e+02  1.22e-05 7.13e-08  1.27e-07  1045s
+  31   1.78757438e+02  1.78125111e+02  1.21e-05 5.39e-08  2.10e-08  1060s
+  32   1.78757269e+02  1.78343264e+02  4.01e-05 1.67e-07  1.38e-08  1072s
+  33   1.78756542e+02  1.78537888e+02  5.01e-05 2.89e-07  7.27e-09  1083s
+  34   1.78750971e+02  1.78630464e+02  6.38e-05 3.12e-07  4.01e-09  1092s
+  35   1.78746981e+02  1.78680578e+02  4.35e-05 1.62e-07  2.21e-09  1103s
+  36   1.78745445e+02  1.78691716e+02  3.66e-05 1.30e-07  1.79e-09  1116s
+  37   1.78743730e+02  1.78707206e+02  2.73e-05 1.07e-07  1.22e-09  1125s
+  38   1.78742925e+02  1.78710902e+02  2.35e-05 9.41e-08  1.07e-09  1139s
+  39   1.78742246e+02  1.78716161e+02  1.97e-05 7.89e-08  8.69e-10  1146s
+  40   1.78741553e+02  1.78720050e+02  1.56e-05 6.52e-08  7.16e-10  1156s
+  41   1.78740707e+02  1.78725974e+02  1.22e-05 4.24e-08  4.97e-10  1169s
+  42   1.78740301e+02  1.78729172e+02  9.91e-06 3.27e-08  3.76e-10  1175s
+  43   1.78739640e+02  1.78731550e+02  1.45e-05 3.26e-08  2.79e-10  1187s
+  44   1.78739358e+02  1.78735497e+02  1.12e-05 6.05e-08  1.36e-10  1199s
+  45   1.78739204e+02  1.78736215e+02  9.31e-06 4.92e-08  1.06e-10  1220s
+  46   1.78739011e+02  1.78737016e+02  7.10e-06 3.96e-08  7.17e-11  1237s
+  47   1.78738937e+02  1.78737378e+02  6.12e-06 3.65e-08  5.63e-11  1246s
+  48   1.78738828e+02  1.78737588e+02  5.10e-06 4.72e-08  4.48e-11  1269s
+  49   1.78738799e+02  1.78737847e+02  4.73e-06 4.73e-08  3.50e-11  1284s
+  50   1.78738750e+02  1.78738017e+02  4.05e-06 4.89e-08  2.73e-11  1298s
+  51   1.78738720e+02  1.78738113e+02  3.68e-06 3.88e-08  2.24e-11  1317s
+  52   1.78738680e+02  1.78738219e+02  2.78e-06 3.70e-08  1.52e-11  1333s
+  53   1.78738632e+02  1.78738299e+02  2.31e-06 4.22e-08  1.11e-11  1353s
+  54   1.78738586e+02  1.78738337e+02  8.05e-06 5.24e-08  8.38e-12  1373s
+  55   1.78738579e+02  1.78738340e+02  7.64e-06 5.11e-08  8.04e-12  1388s
+  56   1.78738566e+02  1.78738342e+02  6.76e-06 5.02e-08  7.43e-12  1403s
+  57   1.78738552e+02  1.78738370e+02  6.08e-06 5.58e-08  6.09e-12  1419s
+  58   1.78738564e+02  1.78738382e+02  6.10e-06 6.72e-08  5.35e-12  1436s
+  59   1.78738545e+02  1.78738396e+02  5.10e-06 7.93e-08  4.35e-12  1451s
+  60   1.78738521e+02  1.78738403e+02  4.24e-06 9.47e-08  3.64e-12  1464s
+  61   1.78738508e+02  1.78738409e+02  3.37e-06 6.75e-08  3.02e-12  1477s
+  62   1.78738501e+02  1.78738416e+02  2.71e-06 7.13e-08  2.49e-12  1490s
+  63   1.78738496e+02  1.78738426e+02  2.24e-06 6.39e-08  1.92e-12  1504s
+  64   1.78738491e+02  1.78738430e+02  1.82e-06 6.79e-08  1.50e-12  1518s
+  65   1.78738479e+02  1.78738435e+02  1.75e-06 8.28e-08  1.09e-12  1535s
+  66   1.78738472e+02  1.78738438e+02  1.32e-06 6.98e-08  7.85e-13  1549s
+  67   1.78738469e+02  1.78738439e+02  1.11e-06 8.26e-08  6.61e-13  1566s
+  68   1.78738469e+02  1.78738440e+02  9.94e-07 7.81e-08  5.69e-13  1584s
+  69   1.78738468e+02  1.78738440e+02  8.18e-07 6.75e-08  4.28e-13  1602s
+  70   1.78738462e+02  1.78738440e+02  7.84e-07 5.70e-08  3.73e-13  1621s
+  71   1.78738440e+02  1.78738441e+02  1.16e-06 5.34e-08  2.78e-13  1634s
+
+Barrier solved model in 71 iterations and 1634.44 seconds (1599.92 work units)
+Optimal objective 1.78738440e+02
+
+
+Root crossover log...
+
+ 16801191 variables added to crossover basis                     1642s
+
+   29733 DPushes remaining with DInf 0.0000000e+00              1645s
+      64 DPushes remaining with DInf 0.0000000e+00              1650s
+       0 DPushes remaining with DInf 0.0000000e+00              1655s
+
+ 1545033 PPushes remaining with PInf 4.3146268e-03              1657s
+ 1167153 PPushes remaining with PInf 2.5167403e-03              1664s
+ 1021586 PPushes remaining with PInf 1.6937452e-03              1669s
+  955594 PPushes remaining with PInf 1.3056155e-03              1674s
+  925162 PPushes remaining with PInf 1.2821126e-03              1678s
+  909146 PPushes remaining with PInf 1.1343422e-03              1683s
+  902845 PPushes remaining with PInf 5.6593345e-03              1688s
+  898598 PPushes remaining with PInf 1.7966315e-03              1693s
+  893533 PPushes remaining with PInf 1.7399328e-03              1698s
+  890344 PPushes remaining with PInf 1.3024258e-02              1702s
+  868237 PPushes remaining with PInf 1.3024251e-02              1718s
+  846132 PPushes remaining with PInf 1.3405792e-02              1727s
+  824027 PPushes remaining with PInf 1.3405792e-02              1738s
+  801922 PPushes remaining with PInf 1.3340650e-02              1748s
+  779817 PPushes remaining with PInf 1.3310418e-02              1756s
+  757712 PPushes remaining with PInf 1.3293677e-02              1764s
+  735607 PPushes remaining with PInf 1.3383430e-02              1774s
+  713502 PPushes remaining with PInf 1.3493930e-02              1789s
+  691397 PPushes remaining with PInf 1.9638251e+01              1806s
+  669292 PPushes remaining with PInf 2.6773491e+01              1820s
+  647187 PPushes remaining with PInf 2.6773490e+01              1843s
+  625082 PPushes remaining with PInf 2.6649922e+01              1857s
+  602977 PPushes remaining with PInf 2.6645022e+01              1871s
+  580872 PPushes remaining with PInf 2.6643398e+01              1885s
+  558767 PPushes remaining with PInf 2.6643393e+01              1901s
+  536662 PPushes remaining with PInf 2.6643386e+01              1916s
+  514557 PPushes remaining with PInf 2.6212622e+01              1962s
+  492452 PPushes remaining with PInf 2.5924823e+01              1981s
+  470347 PPushes remaining with PInf 2.5923318e+01              1993s
+  448242 PPushes remaining with PInf 2.5801115e+01              2016s
+  426137 PPushes remaining with PInf 2.5801091e+01              2031s
+  404032 PPushes remaining with PInf 2.5781402e+01              2046s
+  381927 PPushes remaining with PInf 2.5780600e+01              2069s
+  359822 PPushes remaining with PInf 2.5780527e+01              2092s
+  340842 PPushes remaining with PInf 2.5780527e+01              2108s
+  319577 PPushes remaining with PInf 2.5780421e+01              2141s
+  297472 PPushes remaining with PInf 2.5780419e+01              2165s
+  284565 PPushes remaining with PInf 2.5780417e+01              2179s
+  273201 PPushes remaining with PInf 2.5780416e+01              2191s
+  251096 PPushes remaining with PInf 2.5780416e+01              2208s
+  231162 PPushes remaining with PInf 2.5780404e+01              2225s
+  209310 PPushes remaining with PInf 2.5779734e+01              2243s
+  187205 PPushes remaining with PInf 2.5779727e+01              2256s
+  165100 PPushes remaining with PInf 2.5779723e+01              2273s
+  142995 PPushes remaining with PInf 2.5779718e+01              2290s
+  120890 PPushes remaining with PInf 2.5779709e+01              2304s
+  100819 PPushes remaining with PInf 2.5779661e+01              2323s
+   78714 PPushes remaining with PInf 2.5779661e+01              2340s
+   56609 PPushes remaining with PInf 2.5779659e+01              2358s
+   40115 PPushes remaining with PInf 2.5776338e+01              2371s
+   22520 PPushes remaining with PInf 2.5776338e+01              2387s
+     415 PPushes remaining with PInf 2.5776325e+01              2404s
+       0 PPushes remaining with PInf 2.5748783e+01              2463s
+
+Restart crossover...
+
+ 16801191 variables added to crossover basis                     2471s
+
+   29734 DPushes remaining with DInf 0.0000000e+00              2474s
+     322 DPushes remaining with DInf 0.0000000e+00              2477s
+       4 DPushes remaining with DInf 0.0000000e+00              2482s
+       0 DPushes remaining with DInf 0.0000000e+00              2484s
+
+ 1545033 PPushes remaining with PInf 3.9187613e-03              2486s
+ 1167141 PPushes remaining with PInf 2.4718773e-03              2492s
+ 1021532 PPushes remaining with PInf 2.1109833e-03              2498s
+  955158 PPushes remaining with PInf 2.2865817e-03              2503s
+  924950 PPushes remaining with PInf 2.0799636e-03              2507s
+  908434 PPushes remaining with PInf 1.9487640e-03              2512s
+  902311 PPushes remaining with PInf 6.1278021e-03              2517s
+  898126 PPushes remaining with PInf 2.4995762e-03              2522s
+  892418 PPushes remaining with PInf 2.5687064e-03              2526s
+  889539 PPushes remaining with PInf 3.3303023e-03              2531s
+  885347 PPushes remaining with PInf 3.3278531e-03              2535s
+  877001 PPushes remaining with PInf 9.8770042e-03              2544s
+  872828 PPushes remaining with PInf 9.8770043e-03              2548s
+  868655 PPushes remaining with PInf 9.8770042e-03              2552s
+  864482 PPushes remaining with PInf 9.8770042e-03              2557s
+  860309 PPushes remaining with PInf 9.8770042e-03              2561s
+  856136 PPushes remaining with PInf 1.1788614e+01              2565s
+  851963 PPushes remaining with PInf 2.2357458e+01              2570s
+  847790 PPushes remaining with PInf 2.2357555e+01              2576s
+  843617 PPushes remaining with PInf 2.2357509e+01              2581s
+  839444 PPushes remaining with PInf 2.2357509e+01              2585s
+  835271 PPushes remaining with PInf 2.2357509e+01              2590s
+  826925 PPushes remaining with PInf 2.2357509e+01              2599s
+  822752 PPushes remaining with PInf 2.2357509e+01              2604s
+  818579 PPushes remaining with PInf 2.2357509e+01              2609s
+  814406 PPushes remaining with PInf 2.2357509e+01              2613s
+  810233 PPushes remaining with PInf 2.2357509e+01              2618s
+  806060 PPushes remaining with PInf 2.2357491e+01              2623s
+  801887 PPushes remaining with PInf 2.2357195e+01              2627s
+  797714 PPushes remaining with PInf 2.2354471e+01              2632s
+  793541 PPushes remaining with PInf 2.2354472e+01              2637s
+  789368 PPushes remaining with PInf 2.2354472e+01              2642s
+  785195 PPushes remaining with PInf 2.2354471e+01              2646s
+  781022 PPushes remaining with PInf 2.2354471e+01              2651s
+  776849 PPushes remaining with PInf 2.2354471e+01              2655s
+  772676 PPushes remaining with PInf 2.2354471e+01              2660s
+  764330 PPushes remaining with PInf 2.2354466e+01              2670s
+  760157 PPushes remaining with PInf 2.2354466e+01              2674s
+  755984 PPushes remaining with PInf 2.2354163e+01              2679s
+  751811 PPushes remaining with PInf 2.2354161e+01              2684s
+  747638 PPushes remaining with PInf 2.2354161e+01              2689s
+  743465 PPushes remaining with PInf 2.2354161e+01              2694s
+  739292 PPushes remaining with PInf 2.2354161e+01              2698s
+  735119 PPushes remaining with PInf 2.2355009e+01              2704s
+  730946 PPushes remaining with PInf 2.2355009e+01              2709s
+  726773 PPushes remaining with PInf 2.2340543e+01              2715s
+  722600 PPushes remaining with PInf 2.2340810e+01              2720s
+  718427 PPushes remaining with PInf 2.2340600e+01              2726s
+  714254 PPushes remaining with PInf 2.2340600e+01              2732s
+  710081 PPushes remaining with PInf 2.2340600e+01              2738s
+  705908 PPushes remaining with PInf 2.2339362e+01              2743s
+  701735 PPushes remaining with PInf 2.2337716e+01              2749s
+  697562 PPushes remaining with PInf 2.2337716e+01              2754s
+  693389 PPushes remaining with PInf 2.2337716e+01              2759s
+  689216 PPushes remaining with PInf 2.2337715e+01              2765s
+  685043 PPushes remaining with PInf 2.2337715e+01              2770s
+  680870 PPushes remaining with PInf 2.2337715e+01              2776s
+  676697 PPushes remaining with PInf 2.2337635e+01              2781s
+  672524 PPushes remaining with PInf 2.7435518e+01              2787s
+  668351 PPushes remaining with PInf 3.3164369e+01              2793s
+  664178 PPushes remaining with PInf 3.3164367e+01              2798s
+  660005 PPushes remaining with PInf 3.3163803e+01              2804s
+  655832 PPushes remaining with PInf 3.2675371e+01              2809s
+  651659 PPushes remaining with PInf 3.2675371e+01              2815s
+  647486 PPushes remaining with PInf 3.2675371e+01              2821s
+  643313 PPushes remaining with PInf 3.2675371e+01              2827s
+  639140 PPushes remaining with PInf 3.2675371e+01              2833s
+  634967 PPushes remaining with PInf 3.1749715e+01              2841s
+  630794 PPushes remaining with PInf 3.1749614e+01              2847s
+  626621 PPushes remaining with PInf 3.1749614e+01              2852s
+  622448 PPushes remaining with PInf 3.1749614e+01              2858s
+  618275 PPushes remaining with PInf 3.1749611e+01              2864s
+  614102 PPushes remaining with PInf 3.1642288e+01              2870s
+  609929 PPushes remaining with PInf 3.1642288e+01              2875s
+  605756 PPushes remaining with PInf 3.1633938e+01              2880s
+  601583 PPushes remaining with PInf 3.1365708e+01              2886s
+  597410 PPushes remaining with PInf 3.0829402e+01              2892s
+  593237 PPushes remaining with PInf 3.0713212e+01              2897s
+  589064 PPushes remaining with PInf 3.0712720e+01              2903s
+  584891 PPushes remaining with PInf 3.0711929e+01              2909s
+  580718 PPushes remaining with PInf 3.0711929e+01              2915s
+  576545 PPushes remaining with PInf 2.9781379e+01              2922s
+  572372 PPushes remaining with PInf 2.9780704e+01              2928s
+  568199 PPushes remaining with PInf 2.9779527e+01              2934s
+  564026 PPushes remaining with PInf 2.9732698e+01              2940s
+  559853 PPushes remaining with PInf 2.9718438e+01              2946s
+  555680 PPushes remaining with PInf 2.9718438e+01              2952s
+  551507 PPushes remaining with PInf 2.9142472e+01              2958s
+  547334 PPushes remaining with PInf 2.9060702e+01              2964s
+  543161 PPushes remaining with PInf 2.9060702e+01              2969s
+  538988 PPushes remaining with PInf 2.9060702e+01              2975s
+  534815 PPushes remaining with PInf 2.9060702e+01              2981s
+  530642 PPushes remaining with PInf 2.9060702e+01              2988s
+  526469 PPushes remaining with PInf 2.7998613e+01              2994s
+  522296 PPushes remaining with PInf 2.7998613e+01              3001s
+  518123 PPushes remaining with PInf 2.7998613e+01              3007s
+  513950 PPushes remaining with PInf 2.7998613e+01              3013s
+  509777 PPushes remaining with PInf 2.7998613e+01              3020s
+  505604 PPushes remaining with PInf 2.7998613e+01              3026s
+  501431 PPushes remaining with PInf 2.7998597e+01              3033s
+  497258 PPushes remaining with PInf 2.7448307e+01              3039s
+  493085 PPushes remaining with PInf 2.7448308e+01              3045s
+  488912 PPushes remaining with PInf 2.7360577e+01              3051s
+  484739 PPushes remaining with PInf 2.7360576e+01              3057s
+  480566 PPushes remaining with PInf 2.7360576e+01              3062s
+  476393 PPushes remaining with PInf 2.7360575e+01              3068s
+  472220 PPushes remaining with PInf 2.7334940e+01              3075s
+  468047 PPushes remaining with PInf 2.7334831e+01              3081s
+  463874 PPushes remaining with PInf 2.7334831e+01              3087s
+  459701 PPushes remaining with PInf 2.7177048e+01              3094s
+  455528 PPushes remaining with PInf 2.7176892e+01              3100s
+  451355 PPushes remaining with PInf 2.7176854e+01              3107s
+  447182 PPushes remaining with PInf 2.7176854e+01              3114s
+  443009 PPushes remaining with PInf 2.7176854e+01              3120s
+  438836 PPushes remaining with PInf 2.7176853e+01              3126s
+  434663 PPushes remaining with PInf 2.7176853e+01              3132s
+  430490 PPushes remaining with PInf 2.7177490e+01              3139s
+  426317 PPushes remaining with PInf 2.7177490e+01              3146s
+  422144 PPushes remaining with PInf 2.7177490e+01              3152s
+  417971 PPushes remaining with PInf 2.7177461e+01              3159s
+  413798 PPushes remaining with PInf 2.7177461e+01              3165s
+  409625 PPushes remaining with PInf 2.7177420e+01              3171s
+  405452 PPushes remaining with PInf 2.7176874e+01              3178s
+  401279 PPushes remaining with PInf 2.6970511e+01              3184s
+  397106 PPushes remaining with PInf 2.6860734e+01              3190s
+  392933 PPushes remaining with PInf 2.6860731e+01              3197s
+  388760 PPushes remaining with PInf 2.6860731e+01              3206s
+  384587 PPushes remaining with PInf 2.6861070e+01              3213s
+  380414 PPushes remaining with PInf 2.6860525e+01              3220s
+  376241 PPushes remaining with PInf 2.6860264e+01              3229s
+  372068 PPushes remaining with PInf 2.6860264e+01              3236s
+  367895 PPushes remaining with PInf 2.6860239e+01              3243s
+  363722 PPushes remaining with PInf 2.6860239e+01              3250s
+  359549 PPushes remaining with PInf 2.6859788e+01              3257s
+  355376 PPushes remaining with PInf 2.6859885e+01              3265s
+  351203 PPushes remaining with PInf 2.6859822e+01              3273s
+  347030 PPushes remaining with PInf 2.6859624e+01              3280s
+  342857 PPushes remaining with PInf 2.6859624e+01              3285s
+  338684 PPushes remaining with PInf 2.6859623e+01              3293s
+  334511 PPushes remaining with PInf 2.6858909e+01              3301s
+  330338 PPushes remaining with PInf 2.6858909e+01              3308s
+  326165 PPushes remaining with PInf 2.6858908e+01              3315s
+  321992 PPushes remaining with PInf 2.6858908e+01              3322s
+  317819 PPushes remaining with PInf 2.6858908e+01              3329s
+  313646 PPushes remaining with PInf 2.6858907e+01              3336s
+  309473 PPushes remaining with PInf 2.6858907e+01              3343s
+  305300 PPushes remaining with PInf 2.6858801e+01              3350s
+  301127 PPushes remaining with PInf 2.6858768e+01              3360s
+  296954 PPushes remaining with PInf 2.6858768e+01              3368s
+  292781 PPushes remaining with PInf 2.6858768e+01              3375s
+  288608 PPushes remaining with PInf 2.6858767e+01              3382s
+  284435 PPushes remaining with PInf 2.6858589e+01              3389s
+  280262 PPushes remaining with PInf 2.6858589e+01              3398s
+  276089 PPushes remaining with PInf 2.6858588e+01              3406s
+  271916 PPushes remaining with PInf 2.6858588e+01              3413s
+  267743 PPushes remaining with PInf 2.6858588e+01              3421s
+  263570 PPushes remaining with PInf 2.6858588e+01              3428s
+  259397 PPushes remaining with PInf 2.6718804e+01              3435s
+  255224 PPushes remaining with PInf 2.6718793e+01              3442s
+  251051 PPushes remaining with PInf 2.6718767e+01              3450s
+  246878 PPushes remaining with PInf 2.6639739e+01              3457s
+  242705 PPushes remaining with PInf 2.6639733e+01              3465s
+  238532 PPushes remaining with PInf 2.6639733e+01              3473s
+  234359 PPushes remaining with PInf 2.6639733e+01              3480s
+  230186 PPushes remaining with PInf 2.6639733e+01              3487s
+  226013 PPushes remaining with PInf 2.6639733e+01              3494s
+  221840 PPushes remaining with PInf 2.6624473e+01              3502s
+  217667 PPushes remaining with PInf 2.6623442e+01              3509s
+  213494 PPushes remaining with PInf 2.6623442e+01              3516s
+  209321 PPushes remaining with PInf 2.6618793e+01              3523s
+  205148 PPushes remaining with PInf 2.6600171e+01              3529s
+  200975 PPushes remaining with PInf 2.6600171e+01              3536s
+  196802 PPushes remaining with PInf 2.6600171e+01              3543s
+  192629 PPushes remaining with PInf 2.6600171e+01              3551s
+  188456 PPushes remaining with PInf 2.6600171e+01              3558s
+  184283 PPushes remaining with PInf 2.6600171e+01              3567s
+  180110 PPushes remaining with PInf 2.6600171e+01              3575s
+  175937 PPushes remaining with PInf 2.6600171e+01              3583s
+  171764 PPushes remaining with PInf 2.6600171e+01              3591s
+  167591 PPushes remaining with PInf 2.6570229e+01              3598s
+  163418 PPushes remaining with PInf 2.6570192e+01              3605s
+  159245 PPushes remaining with PInf 2.6513077e+01              3613s
+  155072 PPushes remaining with PInf 2.6513077e+01              3620s
+  150899 PPushes remaining with PInf 2.6512887e+01              3628s
+  146726 PPushes remaining with PInf 2.6512887e+01              3636s
+  142553 PPushes remaining with PInf 2.6512887e+01              3643s
+  138380 PPushes remaining with PInf 2.6512887e+01              3651s
+  134207 PPushes remaining with PInf 2.6512887e+01              3658s
+  130034 PPushes remaining with PInf 2.6512882e+01              3665s
+  125861 PPushes remaining with PInf 2.6512544e+01              3673s
+  121688 PPushes remaining with PInf 2.6512543e+01              3681s
+  117515 PPushes remaining with PInf 2.6512532e+01              3688s
+  113342 PPushes remaining with PInf 2.6264865e+01              3697s
+  109169 PPushes remaining with PInf 2.6264669e+01              3706s
+  104996 PPushes remaining with PInf 2.6264669e+01              3714s
+  100823 PPushes remaining with PInf 2.6264669e+01              3723s
+   96650 PPushes remaining with PInf 2.6264669e+01              3731s
+   92477 PPushes remaining with PInf 2.6264669e+01              3738s
+   88304 PPushes remaining with PInf 2.6264669e+01              3746s
+   84131 PPushes remaining with PInf 2.6264669e+01              3753s
+   79958 PPushes remaining with PInf 2.6264669e+01              3761s
+   75785 PPushes remaining with PInf 2.6093769e+01              3769s
+   71612 PPushes remaining with PInf 2.6050701e+01              3779s
+   67439 PPushes remaining with PInf 2.6050701e+01              3787s
+   63266 PPushes remaining with PInf 2.6050701e+01              3795s
+   59093 PPushes remaining with PInf 2.6050701e+01              3801s
+   54920 PPushes remaining with PInf 2.6050662e+01              3808s
+   50747 PPushes remaining with PInf 2.6050662e+01              3815s
+   46574 PPushes remaining with PInf 2.6050662e+01              3823s
+   42401 PPushes remaining with PInf 2.6050662e+01              3830s
+   38228 PPushes remaining with PInf 2.6050662e+01              3838s
+   34055 PPushes remaining with PInf 2.6050659e+01              3846s
+   29882 PPushes remaining with PInf 2.6050641e+01              3854s
+   25709 PPushes remaining with PInf 2.6050635e+01              3863s
+   21536 PPushes remaining with PInf 2.6050626e+01              3871s
+   17363 PPushes remaining with PInf 2.6050607e+01              3879s
+   13190 PPushes remaining with PInf 2.6050607e+01              3887s
+    9017 PPushes remaining with PInf 2.6050607e+01              3895s
+    4844 PPushes remaining with PInf 2.6050607e+01              3903s
+     671 PPushes remaining with PInf 2.6050607e+01              3911s
+       0 PPushes remaining with PInf 2.6045114e+01              3972s
+
+  Push phase complete: Pinf 2.6045114e+01, Dinf 1.2574884e+01   3976s
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+ 1566663    1.7874227e+02   0.000000e+00   1.257491e+01   3986s
+ 1566763    1.7874226e+02   0.000000e+00   9.349604e+01   4050s
+ 1566873    1.7874218e+02   0.000000e+00   6.581522e+01   4121s
+ 1566983    1.7874218e+02   0.000000e+00   4.445888e+02   4195s
+ 1567093    1.7874213e+02   0.000000e+00   7.073647e+01   4269s
+ 1567241    1.7874200e+02   0.000000e+00   6.099994e+01   4379s
+ 1567421    1.7874200e+02   0.000000e+00   1.073756e+02   4529s
+ 1567601    1.7874199e+02   0.000000e+00   9.954032e+01   4676s
+ 1567781    1.7874199e+02   0.000000e+00   3.933250e+01   4825s
+ 1567961    1.7874199e+02   0.000000e+00   1.537482e+02   4974s
+ 1568141    1.7874199e+02   0.000000e+00   3.151686e+01   5122s
+ 1568321    1.7874198e+02   0.000000e+00   2.749138e+02   5274s
+ 1568501    1.7874198e+02   0.000000e+00   7.995835e+02   5422s
+ 1568681    1.7874198e+02   0.000000e+00   1.993754e+02   5570s
+ 1568861    1.7874197e+02   0.000000e+00   2.927628e+02   5722s
+ 1569041    1.7874197e+02   0.000000e+00   4.113003e+02   5871s
+ 1569221    1.7874197e+02   0.000000e+00   3.540875e+02   6021s
+ 1569401    1.7874196e+02   0.000000e+00   1.600309e+02   6171s
+ 1569581    1.7874196e+02   0.000000e+00   1.095003e+02   6321s
+ 1569761    1.7874196e+02   0.000000e+00   2.119348e+03   6468s
+ 1569941    1.7874195e+02   0.000000e+00   1.412600e+02   6617s
+ 1570121    1.7874195e+02   0.000000e+00   2.454164e+02   6773s
+ 1570301    1.7874195e+02   0.000000e+00   1.106075e+02   6935s
+ 1570481    1.7874195e+02   0.000000e+00   1.516180e+02   7085s
+ 1570661    1.7874194e+02   0.000000e+00   1.406668e+02   7239s
+ 1570841    1.7874194e+02   0.000000e+00   9.004081e+01   7391s
+ 1571021    1.7874194e+02   0.000000e+00   6.810479e+01   7543s
+ 1571201    1.7874193e+02   0.000000e+00   4.275811e+02   7698s
+ 1571381    1.7874193e+02   0.000000e+00   6.982327e+01   7851s
+ 1571561    1.7874193e+02   0.000000e+00   1.602986e+02   8005s
+ 1571741    1.7874192e+02   0.000000e+00   5.690402e+01   8156s
+ 1571921    1.7874192e+02   0.000000e+00   3.223728e+02   8309s
+ 1572101    1.7874192e+02   0.000000e+00   1.573917e+02   8461s
+ 1572281    1.7874191e+02   0.000000e+00   2.985391e+02   8615s
+ 1572461    1.7874191e+02   0.000000e+00   1.348475e+02   8766s
+ 1572641    1.7874191e+02   0.000000e+00   6.547099e+01   8921s
+ 1572821    1.7874190e+02   0.000000e+00   1.883201e+02   9080s
+ 1573001    1.7874190e+02   0.000000e+00   2.066099e+02   9234s
+ 1573181    1.7874189e+02   0.000000e+00   3.331214e+02   9384s
+ 1573361    1.7874189e+02   0.000000e+00   6.187658e+01   9528s
+ 1573541    1.7874189e+02   0.000000e+00   8.921162e+02   9676s
+ 1573721    1.7874188e+02   0.000000e+00   2.406728e+03   9830s
+ 1573901    1.7874188e+02   0.000000e+00   2.216774e+03   9978s
+ 1574081    1.7874188e+02   0.000000e+00   2.772960e+02  10129s
+ 1574261    1.7874187e+02   0.000000e+00   4.755745e+03  10282s
+ 1574441    1.7874187e+02   0.000000e+00   3.318184e+02  10430s
+ 1574621    1.7874187e+02   0.000000e+00   1.965295e+02  10588s
+ 1574801    1.7874186e+02   0.000000e+00   2.463314e+02  10746s
+ 1574981    1.7874186e+02   0.000000e+00   2.695062e+02  10897s
+ 1575161    1.7874185e+02   0.000000e+00   3.432611e+02  11049s
+ 1575341    1.7874185e+02   0.000000e+00   6.538249e+02  11200s
+ 1575521    1.7874185e+02   0.000000e+00   1.510681e+02  11353s
+ 1575701    1.7874184e+02   0.000000e+00   2.028861e+02  11513s
+ 1575881    1.7874184e+02   0.000000e+00   5.094518e+02  11669s
+ 1576061    1.7874183e+02   0.000000e+00   3.117675e+02  11820s
+ 1576241    1.7874183e+02   0.000000e+00   4.661495e+02  11970s
+ 1576421    1.7874183e+02   0.000000e+00   6.930633e+02  12121s
+ 1576601    1.7874182e+02   0.000000e+00   2.108181e+02  12281s
+ 1576781    1.7874182e+02   0.000000e+00   1.361190e+02  12434s
+ 1576961    1.7874181e+02   0.000000e+00   5.748801e+02  12588s
+ 1577141    1.7874177e+02   0.000000e+00   2.883391e+02  12737s
+ 1577321    1.7874177e+02   0.000000e+00   1.275053e+03  12888s
+ 1577501    1.7874176e+02   0.000000e+00   5.531335e+02  13044s
+ 1577681    1.7874175e+02   0.000000e+00   1.273413e+02  13197s
+ 1577861    1.7874175e+02   0.000000e+00   2.368337e+02  13352s
+ 1578041    1.7874175e+02   0.000000e+00   1.674759e+02  13505s
+ 1578221    1.7874174e+02   0.000000e+00   2.706293e+02  13657s
+ 1578401    1.7874174e+02   0.000000e+00   1.140364e+03  13811s
+ 1578581    1.7874173e+02   0.000000e+00   2.146457e+02  13965s
+ 1578761    1.7874173e+02   0.000000e+00   1.699437e+02  14134s
+ 1578941    1.7874173e+02   0.000000e+00   5.730061e+01  14282s
+ 1579121    1.7874172e+02   0.000000e+00   4.103989e+02  14442s
+ 1579311    1.7874172e+02   0.000000e+00   1.734220e+02  14595s
+ 1579411    1.7874172e+02   0.000000e+00   8.221116e+01  14672s
+ 1579511    1.7874172e+02   0.000000e+00   6.181249e+01  14751s
+ 1579611    1.7874171e+02   0.000000e+00   1.393805e+02  14831s
+ 1579801    1.7874171e+02   0.000000e+00   4.425596e+02  14980s
+ 1579901    1.7874171e+02   0.000000e+00   5.386350e+01  15058s
+ 1580081    1.7874170e+02   0.000000e+00   9.542032e+02  15212s
+ 1580261    1.7874170e+02   0.000000e+00   1.468621e+02  15361s
+ 1580441    1.7874166e+02   0.000000e+00   4.584412e+02  15515s
+ 1580621    1.7874166e+02   0.000000e+00   3.795172e+02  15667s
+ 1580801    1.7874165e+02   0.000000e+00   2.242364e+02  15818s
+ 1580981    1.7874165e+02   0.000000e+00   2.862150e+02  15979s
+ 1581161    1.7874164e+02   0.000000e+00   1.221504e+02  16136s
+ 1581341    1.7874164e+02   0.000000e+00   8.781867e+02  16285s
+ 1581521    1.7874164e+02   0.000000e+00   1.865821e+03  16441s
+ 1581701    1.7874164e+02   0.000000e+00   1.372186e+02  16592s
+ 1581881    1.7874163e+02   0.000000e+00   2.195906e+02  16762s
+ 1582061    1.7874163e+02   0.000000e+00   4.514276e+02  16921s
+ 1582241    1.7874163e+02   0.000000e+00   5.619604e+02  17078s
+ 1582421    1.7874162e+02   0.000000e+00   6.112451e+01  17239s
+ 1582601    1.7874162e+02   0.000000e+00   1.349640e+03  17398s
+ 1582781    1.7874162e+02   0.000000e+00   3.969947e+02  17556s
+ 1582961    1.7874161e+02   0.000000e+00   2.656340e+02  17723s
+ 1583141    1.7874161e+02   0.000000e+00   9.329247e+01  17880s
+ 1583321    1.7874160e+02   0.000000e+00   1.766149e+02  18038s
+ 1583421    1.7874160e+02   0.000000e+00   1.643854e+02  18124s
+ 1583521    1.7874160e+02   0.000000e+00   7.690300e+02  18208s
+ 1583621    1.7874160e+02   0.000000e+00   4.348391e+02  18292s
+ 1583721    1.7874160e+02   0.000000e+00   2.457130e+02  18376s
+ 1583821    1.7874160e+02   0.000000e+00   9.354428e+01  18457s
+ 1583921    1.7874159e+02   0.000000e+00   4.562160e+02  18537s
+ 1584021    1.7874159e+02   0.000000e+00   8.379807e+01  18619s
+ 1584121    1.7874159e+02   0.000000e+00   7.990141e+02  18700s
+ 1584221    1.7874159e+02   0.000000e+00   3.431250e+02  18784s
+ 1584321    1.7874159e+02   0.000000e+00   5.789790e+02  18864s
+ 1584421    1.7874159e+02   0.000000e+00   3.670677e+02  18946s
+ 1584521    1.7874158e+02   0.000000e+00   5.110025e+02  19027s
+ 1584621    1.7874157e+02   0.000000e+00   1.962993e+02  19109s
+ 1584811    1.7874156e+02   0.000000e+00   3.991637e+01  19263s
+ 1584991    1.7874156e+02   0.000000e+00   2.394537e+02  19412s
+ 1585171    1.7874156e+02   0.000000e+00   8.140035e+01  19579s
+ 1585351    1.7874155e+02   0.000000e+00   2.100900e+02  19729s
+ 1585531    1.7874155e+02   0.000000e+00   1.324551e+02  19879s
+ 1585711    1.7874155e+02   0.000000e+00   1.869491e+02  20034s
+ 1585891    1.7874155e+02   0.000000e+00   1.432841e+03  20195s
+ 1586071    1.7874155e+02   0.000000e+00   4.133193e+02  20359s
+ 1586251    1.7874154e+02   0.000000e+00   1.602714e+02  20516s
+ 1586431    1.7874154e+02   0.000000e+00   4.078627e+02  20669s
+ 1586611    1.7874154e+02   0.000000e+00   5.297570e+01  20822s
+ 1586791    1.7874154e+02   0.000000e+00   4.099958e+02  20971s
+ 1586971    1.7874154e+02   0.000000e+00   1.112870e+02  21124s
+ 1587151    1.7874154e+02   0.000000e+00   5.133109e+02  21281s
+ 1587331    1.7874153e+02   0.000000e+00   3.945124e+02  21432s
+ 1587511    1.7874153e+02   0.000000e+00   7.918833e+01  21582s
+ 1587691    1.7874153e+02   0.000000e+00   3.538809e+02  21742s
+ 1587871    1.7874152e+02   0.000000e+00   2.421466e+05  21901s
+ 1588051    1.7874149e+02   0.000000e+00   2.057932e+02  22055s
+ 1588231    1.7874148e+02   0.000000e+00   1.185262e+03  22208s
+ 1588411    1.7874148e+02   0.000000e+00   1.358405e+02  22361s
+ 1588591    1.7874148e+02   0.000000e+00   1.147322e+02  22519s
+ 1588771    1.7874148e+02   0.000000e+00   2.836302e+02  22683s
+ 1588951    1.7874147e+02   0.000000e+00   3.958593e+02  22838s
+ 1589131    1.7874147e+02   0.000000e+00   2.748512e+02  22989s
+ 1589231    1.7874147e+02   5.039750e-06   6.804233e+12  23071s
+ 1589411    1.7874147e+02   0.000000e+00   8.926205e+01  23222s
+ 1589591    1.7874146e+02   0.000000e+00   1.248477e+02  23374s
+ 1589771    1.7874146e+02   0.000000e+00   2.157703e+02  23527s
+ 1589951    1.7874146e+02   0.000000e+00   3.983497e+02  23689s
+ 1590131    1.7874146e+02   0.000000e+00   5.048245e+02  23850s
+ 1590311    1.7874145e+02   0.000000e+00   3.248613e+02  24007s
+ 1590491    1.7874145e+02   0.000000e+00   3.344179e+02  24165s
+ 1590671    1.7874145e+02   0.000000e+00   3.953607e+02  24322s
+ 1590851    1.7874145e+02   0.000000e+00   8.150442e+02  24482s
+ 1591031    1.7874144e+02   0.000000e+00   3.860649e+02  24644s
+ 1591211    1.7874144e+02   0.000000e+00   4.944813e+02  24802s
+ 1591391    1.7874144e+02   0.000000e+00   4.669970e+02  24960s
+ 1591571    1.7874144e+02   0.000000e+00   1.276360e+02  25122s
+ 1591751    1.7874144e+02   0.000000e+00   4.793978e+01  25291s
+ 1591931    1.7874143e+02   0.000000e+00   1.554445e+02  25456s
+ 1592111    1.7874143e+02   0.000000e+00   1.702568e+02  25612s
+ 1592291    1.7874143e+02   0.000000e+00   8.921852e+02  25769s
+ 1592471    1.7874143e+02   0.000000e+00   2.034559e+02  25925s
+ 1592651    1.7874143e+02   0.000000e+00   1.236171e+02  26079s
+ 1592831    1.7874142e+02   0.000000e+00   4.626399e+01  26235s
+ 1593011    1.7874142e+02   0.000000e+00   8.633545e+01  26385s
+ 1593191    1.7874142e+02   0.000000e+00   7.547429e+01  26538s
+ 1593371    1.7874142e+02   0.000000e+00   4.650597e+02  26692s
+ 1593471    1.7874142e+02   0.000000e+00   1.702825e+02  26776s
+ 1593571    1.7874141e+02   0.000000e+00   1.468377e+02  26862s
+ 1593671    1.7874141e+02   0.000000e+00   1.419031e+02  26950s
+ 1593771    1.7874141e+02   0.000000e+00   7.431896e+01  27040s
+ 1593871    1.7874141e+02   0.000000e+00   4.382045e+02  27131s
+ 1594051    1.7874141e+02   0.000000e+00   6.421823e+02  27294s
+ 1594241    1.7874140e+02   0.000000e+00   3.493274e+03  27460s
+ 1594421    1.7874140e+02   0.000000e+00   2.299095e+02  27619s
+ 1594521    1.7874140e+02   0.000000e+00   1.197802e+02  27704s
+ 1594621    1.7874140e+02   0.000000e+00   1.704760e+02  27789s
+ 1594721    1.7874140e+02   0.000000e+00   1.753196e+02  27869s
+ 1594821    1.7874140e+02   0.000000e+00   1.316786e+02  27953s
+ 1595011    1.7874139e+02   0.000000e+00   3.077739e+02  28114s
+ 1595191    1.7874139e+02   0.000000e+00   1.723503e+02  28271s
+ 1595371    1.7874139e+02   0.000000e+00   3.114839e+02  28427s
+ 1595561    1.7874139e+02   0.000000e+00   2.295171e+02  28593s
+ 1595741    1.7874138e+02   0.000000e+00   1.741333e+02  28755s
+ 1595921    1.7874138e+02   0.000000e+00   3.240512e+02  28914s
+ 1596111    1.7874138e+02   0.000000e+00   9.972264e+02  29079s
+ 1596291    1.7874138e+02   0.000000e+00   4.127377e+01  29230s
+ 1596471    1.7874138e+02   0.000000e+00   4.055822e+01  29384s
+ 1596651    1.7874137e+02   0.000000e+00   1.039904e+02  29540s
+ 1596751    1.7874137e+02   0.000000e+00   7.030733e+02  29621s
+ 1596851    1.7874137e+02   0.000000e+00   7.570325e+01  29701s
+ 1597031    1.7874137e+02   0.000000e+00   5.566800e+02  29859s
+ 1597211    1.7874137e+02   0.000000e+00   2.378701e+02  30012s
+ 1597391    1.7874137e+02   0.000000e+00   4.563849e+01  30168s
+ 1597571    1.7874136e+02   0.000000e+00   2.786564e+02  30326s
+ 1597751    1.7874136e+02   0.000000e+00   1.631280e+02  30492s
+ 1597931    1.7874136e+02   0.000000e+00   1.599682e+02  30658s
+ 1598111    1.7874136e+02   0.000000e+00   3.247999e+02  30821s
+ 1598291    1.7874135e+02   0.000000e+00   5.240072e+02  30979s
+ 1598471    1.7874135e+02   0.000000e+00   1.288533e+02  31143s
+ 1598571    1.7874135e+02   0.000000e+00   1.596313e+02  31230s
+ 1598671    1.7874135e+02   0.000000e+00   4.316162e+02  31311s
+ 1598771    1.7874135e+02   0.000000e+00   1.485156e+03  31394s
+ 1598871    1.7874135e+02   0.000000e+00   2.308447e+02  31476s
+ 1598971    1.7874134e+02   0.000000e+00   2.702277e+02  31561s
+ 1599071    1.7874134e+02   0.000000e+00   1.058042e+03  31644s
+ 1599171    1.7874134e+02   0.000000e+00   2.098148e+03  31727s
+ 1599351    1.7874134e+02   0.000000e+00   2.532081e+02  31875s
+ 1599451    1.7874133e+02   0.000000e+00   3.403737e+02  31957s
+ 1599551    1.7874133e+02   0.000000e+00   3.283354e+02  32040s
+ 1599651    1.7874133e+02   0.000000e+00   4.787704e+02  32123s
+ 1599751    1.7874133e+02   0.000000e+00   3.258142e+02  32204s
+ 1599851    1.7874133e+02   0.000000e+00   2.150542e+02  32287s
+ 1599951    1.7874133e+02   0.000000e+00   1.366830e+03  32370s
+ 1600051    1.7874132e+02   0.000000e+00   7.587847e+02  32454s
+ 1600151    1.7874132e+02   0.000000e+00   3.047384e+03  32539s
+ 1600251    1.7874132e+02   0.000000e+00   1.546714e+03  32624s
+ 1600351    1.7874132e+02   0.000000e+00   8.474623e+02  32707s
+ 1600451    1.7874131e+02   0.000000e+00   1.151484e+03  32790s
+ 1600551    1.7874131e+02   0.000000e+00   1.440027e+03  32877s
+ 1600651    1.7874131e+02   0.000000e+00   1.003971e+02  32963s
+ 1600751    1.7874131e+02   0.000000e+00   6.076488e+02  33046s
+ 1600851    1.7874131e+02   0.000000e+00   3.606575e+02  33130s
+ 1600951    1.7874131e+02   0.000000e+00   3.636043e+02  33214s
+ 1601051    1.7874131e+02   0.000000e+00   5.371470e+02  33299s
+ 1601151    1.7874131e+02   0.000000e+00   4.398571e+02  33383s
+ 1601251    1.7874130e+02   0.000000e+00   1.283065e+03  33467s
+ 1601351    1.7874130e+02   0.000000e+00   4.424442e+02  33554s
+ 1601451    1.7874130e+02   0.000000e+00   4.165437e+02  33640s
+ 1601551    1.7874130e+02   0.000000e+00   2.436794e+02  33725s
+ 1601651    1.7874130e+02   0.000000e+00   3.661867e+02  33811s
+ 1601751    1.7874130e+02   0.000000e+00   4.279083e+02  33897s
+ 1601851    1.7874130e+02   0.000000e+00   2.638880e+02  33988s
+ 1601951    1.7874130e+02   0.000000e+00   3.298672e+02  34073s
+ 1602051    1.7874130e+02   0.000000e+00   1.707881e+02  34159s
+ 1602151    1.7874129e+02   0.000000e+00   9.473655e+02  34242s
+ 1602251    1.7874129e+02   0.000000e+00   2.389084e+02  34333s
+ 1602351    1.7874129e+02   0.000000e+00   5.466825e+02  34420s
+ 1602451    1.7874129e+02   0.000000e+00   4.086843e+02  34503s
+ 1602551    1.7874129e+02   0.000000e+00   7.888006e+01  34590s
+ 1602651    1.7874129e+02   0.000000e+00   5.204299e+02  34682s
+ 1602751    1.7874129e+02   0.000000e+00   7.884370e+02  34776s
+ 1602851    1.7874129e+02   0.000000e+00   9.314219e+02  34866s
+ 1602951    1.7874129e+02   0.000000e+00   4.023149e+02  34949s
+ 1603051    1.7874128e+02   0.000000e+00   4.719525e+02  35033s
+ 1603151    1.7874128e+02   0.000000e+00   5.278195e+02  35118s
+ 1603251    1.7874128e+02   0.000000e+00   2.165854e+02  35200s
+ 1603351    1.7874128e+02   0.000000e+00   2.530692e+02  35284s
+ 1603451    1.7874128e+02   0.000000e+00   2.418097e+02  35367s
+ 1603551    1.7874128e+02   0.000000e+00   4.357325e+01  35454s
+ 1603651    1.7874128e+02   0.000000e+00   4.064217e+01  35538s
+ 1603751    1.7874128e+02   0.000000e+00   7.386530e+01  35620s
+ 1603851    1.7874127e+02   0.000000e+00   2.749753e+02  35710s
+ 1603951    1.7874127e+02   0.000000e+00   1.456754e+02  35796s
+ 1604051    1.7874127e+02   0.000000e+00   9.913150e+01  35882s
+ 1604151    1.7874127e+02   0.000000e+00   1.907574e+02  35963s
+ 1604251    1.7874127e+02   0.000000e+00   8.506273e+01  36046s
+ 1604351    1.7874127e+02   0.000000e+00   1.178281e+02  36128s
+ 1604451    1.7874127e+02   0.000000e+00   7.648864e+01  36212s
+ 1604551    1.7874127e+02   0.000000e+00   1.428645e+02  36295s
+ 1604651    1.7874126e+02   0.000000e+00   4.897905e+02  36378s
+ 1604751    1.7874126e+02   0.000000e+00   1.183269e+03  36462s
+ 1604851    1.7874126e+02   0.000000e+00   8.784435e+02  36547s
+ 1604951    1.7874126e+02   0.000000e+00   3.369076e+02  36632s
+ 1605051    1.7874126e+02   0.000000e+00   2.020124e+02  36716s
+ 1605151    1.7874126e+02   0.000000e+00   3.616158e+01  36800s
+ 1605251    1.7874126e+02   0.000000e+00   1.100250e+03  36881s
+ 1605351    1.7874126e+02   0.000000e+00   1.984209e+02  36967s
+ 1605451    1.7874126e+02   0.000000e+00   9.137970e+01  37054s
+ 1605551    1.7874126e+02   0.000000e+00   4.935433e+02  37138s
+ 1605651    1.7874126e+02   0.000000e+00   1.256706e+02  37222s
+ 1605751    1.7874126e+02   0.000000e+00   2.789001e+02  37309s
+ 1605851    1.7874125e+02   0.000000e+00   5.524472e+01  37398s
+ 1605951    1.7874125e+02   0.000000e+00   4.763590e+01  37487s
+ 1606051    1.7874125e+02   0.000000e+00   1.252223e+02  37573s
+ 1606151    1.7874125e+02   0.000000e+00   1.778996e+02  37657s
+ 1606251    1.7874125e+02   0.000000e+00   1.093300e+02  37740s
+ 1606351    1.7874125e+02   0.000000e+00   5.045018e+02  37828s
+ 1606451    1.7874125e+02   0.000000e+00   4.294048e+02  37916s
+ 1606551    1.7874125e+02   0.000000e+00   3.397097e+01  38004s
+ 1606651    1.7874125e+02   0.000000e+00   3.232619e+02  38093s
+ 1606751    1.7874124e+02   0.000000e+00   9.575459e+01  38183s
+ 1606851    1.7874124e+02   0.000000e+00   4.510627e+01  38273s
+ 1606951    1.7874124e+02   0.000000e+00   7.749483e+01  38362s
+ 1607131    1.7874124e+02   0.000000e+00   1.547707e+02  38525s
+ 1607321    1.7874124e+02   0.000000e+00   2.627202e+02  38694s
+ 1607421    1.7874124e+02   0.000000e+00   7.776812e+01  38783s
+ 1607521    1.7874123e+02   0.000000e+00   1.039482e+02  38869s
+ 1607621    1.7874123e+02   0.000000e+00   1.284766e+02  38954s
+ 1607721    1.7874123e+02   0.000000e+00   2.487012e+02  39039s
+ 1607821    1.7874123e+02   0.000000e+00   1.398494e+02  39124s
+ 1607921    1.7874123e+02   0.000000e+00   7.054090e+01  39208s
+ 1608021    1.7874123e+02   0.000000e+00   5.815248e+01  39294s
+ 1608121    1.7874123e+02   0.000000e+00   7.078129e+01  39378s
+ 1608221    1.7874122e+02   0.000000e+00   6.977523e+02  39462s
+ 1608321    1.7874122e+02   0.000000e+00   1.136553e+02  39548s
+ 1608421    1.7874122e+02   0.000000e+00   1.741435e+02  39634s
+ 1608521    1.7874122e+02   0.000000e+00   2.477150e+02  39716s
+ 1608621    1.7874122e+02   0.000000e+00   2.475652e+02  39799s
+ 1608721    1.7874122e+02   0.000000e+00   3.157920e+02  39883s
+ 1608821    1.7874122e+02   0.000000e+00   2.631784e+02  39968s
+ 1608921    1.7874122e+02   0.000000e+00   3.494201e+02  40053s
+ 1609021    1.7874122e+02   0.000000e+00   6.626858e+01  40137s
+ 1609121    1.7874121e+02   0.000000e+00   4.339413e+02  40219s
+ 1609221    1.7874121e+02   0.000000e+00   2.970580e+02  40303s
+ 1609321    1.7874121e+02   0.000000e+00   6.728955e+01  40388s
+ 1609421    1.7874121e+02   0.000000e+00   6.165022e+02  40473s
+ 1609521    1.7874121e+02   0.000000e+00   7.906396e+01  40557s
+ 1609621    1.7874121e+02   0.000000e+00   1.442256e+02  40640s
+ 1609721    1.7874121e+02   0.000000e+00   1.418386e+02  40726s
+ 1609821    1.7874120e+02   0.000000e+00   1.967340e+02  40810s
+ 1609921    1.7874120e+02   0.000000e+00   8.484182e+02  40893s
+ 1610021    1.7874120e+02   0.000000e+00   1.980536e+02  40978s
+ 1610121    1.7874120e+02   0.000000e+00   6.583411e+01  41061s
+ 1610221    1.7874120e+02   0.000000e+00   8.913490e+02  41144s
+ 1610321    1.7874120e+02   0.000000e+00   4.274079e+03  41231s
+ 1610421    1.7874120e+02   0.000000e+00   4.917560e+02  41318s
+ 1610521    1.7874120e+02   0.000000e+00   4.230955e+02  41403s
+ 1610621    1.7874120e+02   0.000000e+00   1.061002e+03  41488s
+ 1610721    1.7874120e+02   0.000000e+00   1.670270e+02  41573s
+ 1610821    1.7874119e+02   0.000000e+00   1.022940e+02  41658s
+ 1610921    1.7874119e+02   0.000000e+00   2.019572e+02  41742s
+ 1611021    1.7874119e+02   0.000000e+00   2.587363e+02  41825s
+ 1611121    1.7874119e+02   0.000000e+00   9.303759e+01  41909s
+ 1611221    1.7874119e+02   0.000000e+00   8.807536e+01  41994s
+ 1611321    1.7874119e+02   0.000000e+00   2.095794e+02  42078s
+ 1611421    1.7874118e+02   0.000000e+00   2.626841e+02  42161s
+ 1611521    1.7874118e+02   0.000000e+00   2.575297e+02  42243s
+ 1611621    1.7874118e+02   0.000000e+00   2.112080e+02  42326s
+ 1611721    1.7874118e+02   0.000000e+00   1.291248e+02  42411s
+ 1611821    1.7874118e+02   0.000000e+00   1.265268e+02  42498s
+ 1611921    1.7874118e+02   0.000000e+00   5.858932e+01  42579s
+ 1612021    1.7874118e+02   0.000000e+00   9.674399e+01  42661s
+ 1612121    1.7874118e+02   0.000000e+00   1.068157e+03  42745s
+ 1612221    1.7874117e+02   0.000000e+00   1.595584e+02  42826s
+ 1612321    1.7874117e+02   0.000000e+00   1.019350e+02  42907s
+ 1612421    1.7874117e+02   0.000000e+00   6.765130e+01  42988s
+ 1612521    1.7874117e+02   0.000000e+00   1.525089e+02  43070s
+ 1612621    1.7874117e+02   0.000000e+00   2.059415e+02  43151s
+ 1612721    1.7874117e+02   0.000000e+00   5.697581e+01  43233s
+ 1612821    1.7874117e+02   0.000000e+00   3.075487e+02  43317s
+ 1612921    1.7874116e+02   0.000000e+00   1.192100e+02  43398s
+ 1613021    1.7874116e+02   0.000000e+00   1.235935e+02  43480s
+ 1613121    1.7874116e+02   0.000000e+00   6.867655e+01  43564s
+ 1613221    1.7874116e+02   0.000000e+00   1.885097e+02  43649s
+ 1613321    1.7874116e+02   0.000000e+00   8.479484e+01  43733s
+ 1613421    1.7874116e+02   0.000000e+00   1.231881e+02  43817s
+ 1613521    1.7874115e+02   0.000000e+00   3.230743e+02  43899s
+ 1613621    1.7874115e+02   0.000000e+00   2.223362e+02  43982s
+ 1613721    1.7874115e+02   0.000000e+00   2.641916e+02  44064s
+ 1613821    1.7874115e+02   0.000000e+00   4.022688e+02  44151s
+ 1613921    1.7874115e+02   0.000000e+00   6.938893e+01  44232s
+ 1614021    1.7874115e+02   0.000000e+00   8.720953e+01  44314s
+ 1614121    1.7874115e+02   0.000000e+00   5.382946e+02  44395s
+ 1614221    1.7874114e+02   0.000000e+00   4.934555e+02  44478s
+ 1614321    1.7874114e+02   0.000000e+00   1.793122e+03  44560s
+ 1614421    1.7874114e+02   0.000000e+00   4.907796e+01  44644s
+ 1614521    1.7874114e+02   0.000000e+00   7.628912e+02  44726s
+ 1614621    1.7874114e+02   0.000000e+00   4.621767e+02  44809s
+ 1614721    1.7874114e+02   0.000000e+00   4.775648e+02  44888s
+ 1614821    1.7874114e+02   0.000000e+00   1.046525e+03  44972s
+ 1614921    1.7874114e+02   0.000000e+00   1.049135e+03  45050s
+ 1615021    1.7874114e+02   0.000000e+00   1.046547e+03  45129s
+ 1615121    1.7874114e+02   0.000000e+00   1.046570e+03  45210s
+ 1615221    1.7874114e+02   0.000000e+00   1.158074e+03  45298s
+ 1615321    1.7874114e+02   0.000000e+00   1.159365e+03  45389s
+ 1615421    1.7874114e+02   0.000000e+00   7.648673e+01  45473s
+ 1615521    1.7874114e+02   0.000000e+00   2.679141e+03  45557s
+ 1615621    1.7874114e+02   0.000000e+00   4.843221e+01  45641s
+ 1615721    1.7874114e+02   0.000000e+00   4.882299e+01  45723s
+ 1615821    1.7874114e+02   0.000000e+00   7.680654e+01  45805s
+ 1615921    1.7874114e+02   0.000000e+00   1.268364e+02  45882s
+ 1616021    1.7874113e+02   0.000000e+00   4.113671e+02  45964s
+ 1616121    1.7874113e+02   0.000000e+00   1.382150e+02  46047s
+ 1616221    1.7874112e+02   0.000000e+00   9.834898e+01  46131s
+ 1616321    1.7874112e+02   0.000000e+00   2.733137e+02  46214s
+ 1616421    1.7874112e+02   0.000000e+00   4.305403e+02  46293s
+ 1616521    1.7874112e+02   0.000000e+00   4.321662e+02  46374s
+ 1616621    1.7874112e+02   0.000000e+00   1.570826e+02  46454s
+ 1616721    1.7874112e+02   0.000000e+00   1.301807e+03  46535s
+ 1616821    1.7874112e+02   0.000000e+00   1.648952e+02  46618s
+ 1616921    1.7874112e+02   0.000000e+00   1.116882e+02  46701s
+ 1617021    1.7874112e+02   0.000000e+00   9.106849e+02  46781s
+ 1617121    1.7874112e+02   0.000000e+00   9.282037e+01  46862s
+ 1617221    1.7874111e+02   0.000000e+00   7.783971e+01  46943s
+ 1617321    1.7874111e+02   0.000000e+00   2.453524e+02  47027s
+ 1617421    1.7874111e+02   0.000000e+00   6.500477e+02  47108s
+ 1617521    1.7874111e+02   0.000000e+00   1.384558e+03  47192s
+ 1617621    1.7874111e+02   0.000000e+00   1.738696e+02  47274s
+ 1617721    1.7874111e+02   0.000000e+00   6.107391e+01  47355s
+ 1617821    1.7874111e+02   0.000000e+00   1.815320e+02  47438s
+ 1617921    1.7874111e+02   0.000000e+00   1.165998e+02  47523s
+ 1618121    1.7874110e+02   0.000000e+00   1.882990e+02  47690s
+ 1618321    1.7874110e+02   0.000000e+00   4.619144e+01  47855s
+ 1618521    1.7874108e+02   0.000000e+00   4.366101e+01  48012s
+ 1618721    1.7874107e+02   0.000000e+00   1.337729e+02  48171s
+ 1618921    1.7874107e+02   0.000000e+00   4.187657e+02  48340s
+ 1619121    1.7874107e+02   0.000000e+00   1.001634e+03  48505s
+ 1619321    1.7874107e+02   0.000000e+00   5.831745e+01  48665s
+ 1619521    1.7874106e+02   0.000000e+00   2.986702e+02  48825s
+ 1619721    1.7874106e+02   0.000000e+00   4.821801e+02  48986s
+ 1619921    1.7874106e+02   0.000000e+00   4.408905e+02  49153s
+ 1620121    1.7874106e+02   0.000000e+00   1.030487e+03  49324s
+ 1620321    1.7874106e+02   0.000000e+00   4.630370e+01  49487s
+ 1620521    1.7874106e+02   0.000000e+00   4.681011e+01  49655s
+ 1620721    1.7874105e+02   0.000000e+00   6.616826e+02  49812s
+ 1620921    1.7874105e+02   0.000000e+00   1.776331e+02  49970s
+ 1621121    1.7874105e+02   0.000000e+00   5.415513e+01  50135s
+ 1621321    1.7874105e+02   0.000000e+00   2.104130e+02  50294s
+ 1621521    1.7874105e+02   0.000000e+00   4.336006e+03  50451s
+ 1621721    1.7874105e+02   0.000000e+00   4.336094e+03  50612s
+ 1621921    1.7874105e+02   0.000000e+00   4.357322e+03  50768s
+ 1622121    1.7874105e+02   0.000000e+00   8.288242e+01  50937s
+ 1622321    1.7874105e+02   0.000000e+00   1.733814e+02  51099s
+ 1622521    1.7874105e+02   0.000000e+00   6.174412e+01  51264s
+ 1622721    1.7874104e+02   0.000000e+00   7.884328e+02  51429s
+ 1622921    1.7874104e+02   0.000000e+00   4.285387e+03  51589s
+ 1623121    1.7874104e+02   0.000000e+00   2.779352e+02  51751s
+ 1623321    1.7874104e+02   0.000000e+00   9.528255e+01  51918s
+ 1623521    1.7874104e+02   0.000000e+00   3.744085e+03  52078s
+ 1623721    1.7874104e+02   0.000000e+00   3.217160e+03  52234s
+ 1623921    1.7874103e+02   0.000000e+00   1.166892e+02  52394s
+ 1624121    1.7874103e+02   0.000000e+00   4.801781e+03  52559s
+ 1624321    1.7874103e+02   0.000000e+00   3.205065e+02  52730s
+ 1624521    1.7874103e+02   0.000000e+00   2.411529e+03  52899s
+ 1624721    1.7874103e+02   0.000000e+00   3.267062e+02  53069s
+ 1624921    1.7874103e+02   0.000000e+00   2.506260e+02  53239s
+ 1625121    1.7874102e+02   0.000000e+00   1.635367e+02  53401s
+ 1625321    1.7874102e+02   0.000000e+00   5.134836e+02  53565s
+ 1625521    1.7874102e+02   0.000000e+00   1.497507e+02  53730s
+ 1625721    1.7874102e+02   0.000000e+00   1.214980e+03  53901s
+ 1625921    1.7874102e+02   0.000000e+00   1.517666e+02  54069s
+ 1626121    1.7874101e+02   0.000000e+00   5.045166e+02  54231s
+ 1626321    1.7874101e+02   0.000000e+00   1.890776e+02  54393s
+ 1626521    1.7874101e+02   0.000000e+00   1.111193e+02  54565s
+ 1626721    1.7874101e+02   0.000000e+00   1.005786e+03  54728s
+ 1626921    1.7874101e+02   0.000000e+00   7.808435e+02  54895s
+ 1627121    1.7874100e+02   0.000000e+00   3.577407e+02  55058s
+ 1627321    1.7874100e+02   0.000000e+00   1.237670e+02  55175s
+ 1627521    1.7874100e+02   0.000000e+00   2.177044e+02  55285s
+ 1627721    1.7874099e+02   0.000000e+00   1.717635e+02  55409s
+ 1627921    1.7874099e+02   0.000000e+00   3.620615e+02  55532s
+ 1628121    1.7874099e+02   0.000000e+00   3.125062e+02  55640s
+ 1628321    1.7874099e+02   0.000000e+00   1.819543e+03  55758s
+ 1628521    1.7874098e+02   0.000000e+00   5.937244e+02  55881s
+ 1628721    1.7874098e+02   0.000000e+00   1.976106e+02  55994s
+ 1628921    1.7874098e+02   0.000000e+00   3.987512e+02  56109s
+ 1629121    1.7874098e+02   0.000000e+00   5.694874e+02  56223s
+ 1629321    1.7874098e+02   0.000000e+00   3.825902e+02  56350s
+ 1629521    1.7874098e+02   0.000000e+00   2.723247e+02  56471s
+ 1629721    1.7874098e+02   0.000000e+00   4.548381e+01  56589s
+ 1629921    1.7874098e+02   0.000000e+00   3.157814e+02  56701s
+ 1630121    1.7874097e+02   0.000000e+00   6.390346e+01  56813s
+ 1630321    1.7874097e+02   0.000000e+00   7.650840e+01  56926s
+ 1630521    1.7874097e+02   0.000000e+00   1.664190e+03  57039s
+ 1630721    1.7874097e+02   0.000000e+00   5.177975e+01  57152s
+ 1630921    1.7874097e+02   0.000000e+00   3.766069e+02  57266s
+ 1631121    1.7874097e+02   0.000000e+00   2.456229e+02  57379s
+ 1631321    1.7874096e+02   0.000000e+00   5.346205e+01  57493s
+ 1631521    1.7874096e+02   0.000000e+00   1.738084e+03  57615s
+ 1631721    1.7874096e+02   0.000000e+00   4.955896e+01  57726s
+ 1631921    1.7874096e+02   0.000000e+00   4.415899e+01  57843s
+ 1632121    1.7874093e+02   0.000000e+00   1.884212e+02  57960s
+ 1632321    1.7874093e+02   0.000000e+00   3.653780e+01  58074s
+ 1632421    1.7874093e+02   0.000000e+00   6.354608e+01  58131s
+ 1632521    1.7874093e+02   0.000000e+00   1.094608e+02  58187s
+ 1632621    1.7874093e+02   0.000000e+00   2.695459e+02  58244s
+ 1632721    1.7874093e+02   0.000000e+00   9.198558e+01  58306s
+ 1632821    1.7874092e+02   0.000000e+00   6.047691e+01  58364s
+ 1632921    1.7874092e+02   0.000000e+00   9.450909e+01  58418s
+ 1633021    1.7874092e+02   0.000000e+00   2.574083e+02  58471s
+ 1633121    1.7874092e+02   0.000000e+00   2.574108e+02  58525s
+ 1633221    1.7874092e+02   0.000000e+00   2.031040e+01  58581s
+ 1633321    1.7874092e+02   0.000000e+00   1.535214e+02  58638s
+ 1633421    1.7874092e+02   0.000000e+00   1.068279e+02  58705s
+ 1633521    1.7874092e+02   0.000000e+00   3.371892e+01  58767s
+ 1633621    1.7874092e+02   0.000000e+00   1.817571e+02  58824s
+ 1633721    1.7874092e+02   0.000000e+00   4.746244e+01  58881s
+ 1633821    1.7874092e+02   0.000000e+00   9.037342e+01  58938s
+ 1633921    1.7874092e+02   0.000000e+00   5.271058e+01  58996s
+ 1634021    1.7874092e+02   0.000000e+00   4.730737e+01  59054s
+ 1634121    1.7874092e+02   0.000000e+00   9.987696e+01  59111s
+ 1634221    1.7874091e+02   0.000000e+00   1.420075e+02  59168s
+ 1634321    1.7874091e+02   0.000000e+00   8.819526e+01  59227s
+ 1634421    1.7874091e+02   0.000000e+00   2.524477e+02  59284s
+ 1634521    1.7874091e+02   0.000000e+00   7.800030e+02  59341s
+ 1634621    1.7874091e+02   0.000000e+00   1.240498e+02  59401s
+ 1634721    1.7874091e+02   0.000000e+00   1.808259e+02  59457s
+ 1634821    1.7874091e+02   0.000000e+00   7.063027e+01  59525s
+ 1634921    1.7874091e+02   0.000000e+00   3.275972e+02  59590s
+ 1635021    1.7874091e+02   0.000000e+00   1.066650e+03  59649s
+ 1635121    1.7874091e+02   0.000000e+00   9.006363e+02  59705s
+ 1635221    1.7874091e+02   0.000000e+00   7.039594e+02  59760s
+ 1635321    1.7874091e+02   0.000000e+00   3.195449e+02  59815s
+ 1635421    1.7874091e+02   0.000000e+00   3.199458e+02  59870s
+ 1635521    1.7874091e+02   0.000000e+00   1.405357e+02  59925s
+ 1635621    1.7874091e+02   0.000000e+00   5.901957e+02  59980s
+ 1635721    1.7874091e+02   0.000000e+00   5.772355e+02  60034s
+ 1635821    1.7874091e+02   0.000000e+00   5.768505e+02  60088s
+ 1635921    1.7874091e+02   0.000000e+00   7.226035e+02  60144s
+ 1636021    1.7874091e+02   0.000000e+00   7.271801e+02  60199s
+ 1636121    1.7874091e+02   0.000000e+00   9.340865e+02  60255s
+ 1636221    1.7874091e+02   0.000000e+00   9.096500e+02  60309s
+ 1636321    1.7874091e+02   0.000000e+00   2.000290e+02  60367s
+ 1636421    1.7874091e+02   0.000000e+00   1.628604e+02  60432s
+ 1636521    1.7874090e+02   0.000000e+00   1.686143e+02  60495s
+ 1636621    1.7874090e+02   0.000000e+00   1.658535e+02  60552s
+ 1636721    1.7874090e+02   0.000000e+00   8.169673e+01  60609s
+ 1636821    1.7874090e+02   0.000000e+00   1.002971e+02  60680s
+ 1636921    1.7874090e+02   0.000000e+00   1.938789e+02  60737s
+ 1637021    1.7874090e+02   0.000000e+00   4.114072e+02  60795s
+ 1637121    1.7874090e+02   0.000000e+00   8.905468e+01  60852s
+ 1637221    1.7874090e+02   0.000000e+00   2.708955e+01  60923s
+ 1637321    1.7874090e+02   0.000000e+00   3.971737e+02  60982s
+ 1637421    1.7874090e+02   0.000000e+00   1.350458e+02  61039s
+ 1637521    1.7874089e+02   0.000000e+00   3.478954e+02  61106s
+ 1637631    1.7874089e+02   0.000000e+00   7.922472e+01  61180s
+ 1637741    1.7874089e+02   0.000000e+00   4.723554e+01  61243s
+ 1637851    1.7874089e+02   0.000000e+00   6.169505e+01  61310s
+ 1637961    1.7874089e+02   0.000000e+00   1.593533e+02  61371s
+ 1638071    1.7874089e+02   0.000000e+00   8.012182e+01  61430s
+ 1638181    1.7874089e+02   0.000000e+00   1.382935e+02  61489s
+ 1638291    1.7874089e+02   0.000000e+00   5.237074e+02  61549s
+ 1638401    1.7874089e+02   0.000000e+00   5.353710e+01  61609s
+ 1638511    1.7874088e+02   0.000000e+00   2.859418e+02  61668s
+ 1638621    1.7874088e+02   0.000000e+00   4.363932e+01  61727s
+ 1638731    1.7874088e+02   0.000000e+00   1.319650e+02  61786s
+ 1638841    1.7874088e+02   0.000000e+00   1.342284e+02  61843s
+ 1638951    1.7874088e+02   0.000000e+00   6.227976e+01  61902s
+ 1639051    1.7874088e+02   0.000000e+00   1.405819e+02  61958s
+ 1639161    1.7874088e+02   0.000000e+00   1.045519e+02  62019s
+ 1639261    1.7874088e+02   0.000000e+00   6.311955e+01  62075s
+ 1639361    1.7874088e+02   0.000000e+00   8.213737e+01  62131s
+ 1639461    1.7874088e+02   0.000000e+00   3.507660e+02  62189s
+ 1639561    1.7874088e+02   0.000000e+00   4.488517e+01  62246s
+ 1639661    1.7874088e+02   0.000000e+00   7.663131e+01  62302s
+ 1639761    1.7874088e+02   0.000000e+00   9.893301e+01  62360s
+ 1639861    1.7874087e+02   0.000000e+00   6.934665e+02  62417s
+ 1639961    1.7874087e+02   0.000000e+00   6.358157e+01  62475s
+ 1640061    1.7874087e+02   0.000000e+00   2.038115e+02  62532s
+ 1640161    1.7874087e+02   0.000000e+00   1.851035e+02  62589s
+ 1640261    1.7874087e+02   0.000000e+00   2.828187e+02  62647s
+ 1640361    1.7874087e+02   0.000000e+00   1.006469e+02  62705s
+ 1640461    1.7874087e+02   0.000000e+00   4.468813e+01  62765s
+ 1640561    1.7874087e+02   0.000000e+00   7.816545e+02  62822s
+ 1640661    1.7874087e+02   0.000000e+00   1.122049e+02  62882s
+ 1640761    1.7874087e+02   0.000000e+00   1.664605e+02  62941s
+ 1640861    1.7874086e+02   0.000000e+00   2.351863e+02  63000s
+ 1640961    1.7874086e+02   0.000000e+00   7.634393e+01  63059s
+ 1641061    1.7874086e+02   0.000000e+00   1.282884e+02  63117s
+ 1641161    1.7874086e+02   0.000000e+00   2.505527e+02  63175s
+ 1641261    1.7874086e+02   0.000000e+00   9.389577e+01  63233s
+ 1641361    1.7874086e+02   0.000000e+00   3.191945e+02  63292s
+ 1641471    1.7874086e+02   0.000000e+00   1.700360e+03  63353s
+ 1641581    1.7874086e+02   0.000000e+00   1.700268e+03  63411s
+ 1641681    1.7874086e+02   0.000000e+00   7.138705e+01  63466s
+ 1641781    1.7874086e+02   0.000000e+00   3.533042e+02  63523s
+ 1641881    1.7874086e+02   0.000000e+00   9.829455e+01  63581s
+ 1641981    1.7874085e+02   0.000000e+00   1.615710e+02  63639s
+ 1642081    1.7874085e+02   0.000000e+00   1.276078e+02  63696s
+ 1642181    1.7874085e+02   0.000000e+00   3.619352e+02  63753s
+ 1642281    1.7874085e+02   0.000000e+00   9.126651e+01  63809s
+ 1642381    1.7874085e+02   0.000000e+00   5.081311e+01  63866s
+ 1642481    1.7874085e+02   0.000000e+00   6.856890e+01  63923s
+ 1642581    1.7874085e+02   0.000000e+00   5.085709e+02  63980s
+ 1642681    1.7874085e+02   0.000000e+00   4.733825e+02  64037s
+ 1642781    1.7874085e+02   0.000000e+00   6.753694e+01  64094s
+ 1642881    1.7874085e+02   0.000000e+00   2.519743e+01  64152s
+ 1642981    1.7874084e+02   0.000000e+00   7.412993e+01  64210s
+ 1643081    1.7874084e+02   0.000000e+00   4.999332e+01  64266s
+ 1643181    1.7874084e+02   0.000000e+00   8.664317e+01  64324s
+ 1643281    1.7874084e+02   0.000000e+00   7.353148e+01  64381s
+ 1643381    1.7874084e+02   0.000000e+00   7.690491e+02  64438s
+ 1643481    1.7874084e+02   0.000000e+00   2.146187e+02  64497s
+ 1643581    1.7874084e+02   0.000000e+00   8.434376e+02  64555s
+ 1643681    1.7874084e+02   0.000000e+00   4.189818e+02  64611s
+ 1643781    1.7874083e+02   0.000000e+00   4.736168e+02  64669s
+ 1643881    1.7874083e+02   0.000000e+00   1.541680e+03  64727s
+ 1643981    1.7874083e+02   0.000000e+00   9.542257e+02  64786s
+ 1644081    1.7874083e+02   0.000000e+00   1.897859e+02  64844s
+ 1644181    1.7874083e+02   0.000000e+00   9.744176e+01  64902s
+ 1644281    1.7874083e+02   0.000000e+00   8.423596e+01  64960s
+ 1644381    1.7874083e+02   0.000000e+00   1.606181e+02  65018s
+ 1644481    1.7874083e+02   0.000000e+00   1.033836e+02  65076s
+ 1644581    1.7874083e+02   0.000000e+00   9.815652e+02  65134s
+ 1644691    1.7874083e+02   0.000000e+00   9.795813e+02  65193s
+ 1644801    1.7874083e+02   0.000000e+00   9.795915e+02  65251s
+ 1644901    1.7874083e+02   0.000000e+00   1.029946e+02  65305s
+ 1645001    1.7874083e+02   0.000000e+00   9.347689e+02  65360s
+ 1645101    1.7874083e+02   0.000000e+00   8.732885e+02  65415s
+ 1645201    1.7874082e+02   0.000000e+00   7.342177e+01  65473s
+ 1645301    1.7874082e+02   0.000000e+00   8.352505e+02  65530s
+ 1645401    1.7874082e+02   0.000000e+00   3.124622e+02  65588s
+ 1645501    1.7874082e+02   0.000000e+00   2.484628e+02  65648s
+ 1645601    1.7874082e+02   0.000000e+00   8.062795e+01  65706s
+ 1645701    1.7874082e+02   0.000000e+00   2.672419e+02  65762s
+ 1645801    1.7874082e+02   0.000000e+00   8.929793e+01  65817s
+ 1645901    1.7874082e+02   0.000000e+00   3.038071e+02  65872s
+ 1646001    1.7874082e+02   0.000000e+00   3.478295e+02  65926s
+ 1646101    1.7874082e+02   0.000000e+00   3.483350e+02  65980s
+ 1646201    1.7874082e+02   0.000000e+00   3.902414e+02  66034s
+ 1646301    1.7874081e+02   0.000000e+00   1.098242e+03  66091s
+ 1646401    1.7874081e+02   0.000000e+00   7.204894e+01  66150s
+ 1646501    1.7874081e+02   0.000000e+00   1.115221e+02  66210s
+ 1646601    1.7874081e+02   0.000000e+00   5.321947e+02  66266s
+ 1646701    1.7874081e+02   0.000000e+00   2.341196e+02  66326s
+ 1646801    1.7874081e+02   0.000000e+00   6.732912e+01  66385s
+ 1646901    1.7874081e+02   0.000000e+00   2.633432e+02  66443s
+ 1647001    1.7874081e+02   0.000000e+00   2.149749e+02  66502s
+ 1647101    1.7874081e+02   0.000000e+00   2.442917e+01  66558s
+ 1647211    1.7874080e+02   0.000000e+00   6.970757e+05  66616s
+ 1647311    1.7874079e+02   0.000000e+00   6.947405e+05  66671s
+ 1647411    1.7874079e+02   0.000000e+00   1.038159e+01  66728s
+ 1647521    1.7874079e+02   0.000000e+00   2.766819e+01  66784s
+ 1647631    1.7874078e+02   0.000000e+00   5.964431e+01  66839s
+ 1647741    1.7874078e+02   0.000000e+00   7.744180e+01  66894s
+ 1647851    1.7874078e+02   0.000000e+00   7.440597e+01  66960s
+ 1647961    1.7874078e+02   0.000000e+00   1.989391e+02  67017s
+ 1648071    1.7874078e+02   0.000000e+00   7.404426e+01  67086s
+ 1648181    1.7874078e+02   0.000000e+00   2.087511e+02  67143s
+ 1648281    1.7874078e+02   0.000000e+00   1.347842e+02  67199s
+ 1648381    1.7874078e+02   0.000000e+00   1.636197e+02  67254s
+ 1648491    1.7874078e+02   0.000000e+00   1.227121e+02  67310s
+ 1648601    1.7874078e+02   0.000000e+00   1.227018e+02  67366s
+ 1648711    1.7874078e+02   0.000000e+00   1.227391e+02  67436s
+ 1648821    1.7874078e+02   0.000000e+00   4.917156e+01  67506s
+ 1648921    1.7874078e+02   0.000000e+00   1.107248e+02  67562s
+ 1649021    1.7874078e+02   0.000000e+00   1.147205e+02  67617s
+ 1649131    1.7874078e+02   0.000000e+00   7.876784e+01  67677s
+ 1649241    1.7874078e+02   0.000000e+00   1.470677e+02  67734s
+ 1649351    1.7874078e+02   0.000000e+00   4.895057e+02  67791s
+ 1649461    1.7874078e+02   0.000000e+00   4.563756e+02  67849s
+ 1649561    1.7874078e+02   0.000000e+00   8.621330e+01  67903s
+ 1649661    1.7874078e+02   0.000000e+00   2.553155e+02  67961s
+ 1649761    1.7874078e+02   0.000000e+00   7.788783e+01  68015s
+ 1649861    1.7874078e+02   0.000000e+00   1.365151e+02  68071s
+ 1649961    1.7874078e+02   0.000000e+00   3.812539e+02  68127s
+ 1650061    1.7874078e+02   0.000000e+00   9.218269e+01  68183s
+ 1650161    1.7874078e+02   0.000000e+00   1.238488e+02  68240s
+ 1650261    1.7874078e+02   0.000000e+00   7.736075e+01  68296s
+ 1650361    1.7874078e+02   0.000000e+00   3.386767e+01  68352s
+ 1650461    1.7874078e+02   0.000000e+00   2.408122e+01  68419s
+ 1650561    1.7874076e+02   0.000000e+00   2.183803e+05  68483s
+ 1650661    1.7874075e+02   0.000000e+00   2.195976e+05  68541s
+ 1650761    1.7874075e+02   0.000000e+00   2.566599e+01  68599s
+ 1650871    1.7874075e+02   0.000000e+00   1.834238e+01  68657s
+ 1650971    1.7874075e+02   0.000000e+00   1.470630e+02  68712s
+ 1651071    1.7874075e+02   0.000000e+00   3.959063e+01  68767s
+ 1651171    1.7874075e+02   0.000000e+00   8.214873e+01  68823s
+ 1651271    1.7874075e+02   0.000000e+00   5.703260e+01  68878s
+ 1651371    1.7874075e+02   0.000000e+00   4.469906e+01  68934s
+ 1651471    1.7874075e+02   0.000000e+00   1.667141e+02  68989s
+ 1651571    1.7874075e+02   0.000000e+00   4.634607e+01  69045s
+ 1651671    1.7874075e+02   0.000000e+00   1.436519e+02  69102s
+ 1651771    1.7874075e+02   0.000000e+00   9.097129e+02  69157s
+ 1651871    1.7874074e+02   0.000000e+00   7.225266e+01  69213s
+ 1651971    1.7874074e+02   0.000000e+00   4.027928e+01  69268s
+ 1652071    1.7874074e+02   0.000000e+00   2.031427e+01  69323s
+ 1652171    1.7874074e+02   0.000000e+00   1.470303e+01  69379s
+ 1652271    1.7874074e+02   0.000000e+00   1.242142e+01  69431s
+ 1652371    1.7874074e+02   0.000000e+00   2.368742e+01  69485s
+ 1652471    1.7874074e+02   0.000000e+00   2.228844e+01  69540s
+ 1652571    1.7874074e+02   0.000000e+00   1.153971e+02  69595s
+ 1652671    1.7874074e+02   0.000000e+00   4.062609e+01  69651s
+ 1652771    1.7874074e+02   0.000000e+00   3.147551e+01  69707s
+ 1652871    1.7874074e+02   0.000000e+00   3.718044e+02  69763s
+ 1652971    1.7874074e+02   0.000000e+00   6.063785e+01  69818s
+ 1653071    1.7874074e+02   0.000000e+00   1.235112e+02  69874s
+ 1653171    1.7874074e+02   0.000000e+00   1.720278e+01  69930s
+ 1653271    1.7874074e+02   0.000000e+00   5.982055e+02  69985s
+ 1653371    1.7874074e+02   0.000000e+00   3.225457e+01  70040s
+ 1653471    1.7874074e+02   0.000000e+00   1.986460e+02  70096s
+ 1653571    1.7874074e+02   0.000000e+00   8.432201e+01  70152s
+ 1653671    1.7874073e+02   0.000000e+00   7.657391e+01  70213s
+ 1653771    1.7874073e+02   0.000000e+00   1.256850e+02  70268s
+ 1653871    1.7874073e+02   0.000000e+00   3.242669e+01  70322s
+ 1653971    1.7874073e+02   0.000000e+00   2.117343e+02  70378s
+ 1654071    1.7874073e+02   0.000000e+00   5.691137e+01  70445s
+ 1654171    1.7874073e+02   0.000000e+00   7.601417e+01  70502s
+ 1654271    1.7874073e+02   0.000000e+00   4.859842e+02  70558s
+ 1654371    1.7874073e+02   0.000000e+00   6.259829e+01  70619s
+ 1654471    1.7874073e+02   0.000000e+00   2.228842e+02  70684s
+ 1654581    1.7874073e+02   0.000000e+00   2.375266e+02  70748s
+ 1654681    1.7874073e+02   0.000000e+00   1.108237e+02  70813s
+ 1654781    1.7874073e+02   0.000000e+00   5.961603e+02  70871s
+ 1654881    1.7874073e+02   0.000000e+00   5.002732e+01  70929s
+ 1654981    1.7874073e+02   0.000000e+00   1.373526e+02  70985s
+ 1655081    1.7874073e+02   0.000000e+00   9.522827e+01  71041s
+ 1655181    1.7874073e+02   0.000000e+00   2.327146e+02  71098s
+ 1655281    1.7874073e+02   0.000000e+00   4.495891e+02  71153s
+ 1655381    1.7874073e+02   0.000000e+00   2.615809e+02  71209s
+ 1655481    1.7874073e+02   0.000000e+00   6.086507e+01  71278s
+ 1655581    1.7874073e+02   0.000000e+00   4.060004e+02  71334s
+ 1655681    1.7874073e+02   0.000000e+00   4.035181e+02  71395s
+ 1655781    1.7874073e+02   0.000000e+00   1.675737e+01  71449s
+ 1655881    1.7874072e+02   0.000000e+00   5.926298e+01  71505s
+ 1655981    1.7874072e+02   0.000000e+00   1.422366e+02  71568s
+ 1656081    1.7874072e+02   0.000000e+00   1.034060e+02  71626s
+ 1656181    1.7874072e+02   0.000000e+00   2.972509e+01  71683s
+ 1656281    1.7874072e+02   0.000000e+00   2.092088e+01  71740s
+ 1656381    1.7874072e+02   0.000000e+00   8.573409e+01  71796s
+ 1656481    1.7874072e+02   0.000000e+00   3.648430e+01  71862s
+ 1656591    1.7874072e+02   0.000000e+00   3.646079e+01  71921s
+ 1656701    1.7874072e+02   0.000000e+00   3.679174e+01  71979s
+ 1656801    1.7874072e+02   0.000000e+00   1.830826e+02  72034s
+ 1656911    1.7874072e+02   0.000000e+00   1.885879e+02  72095s
+ 1657011    1.7874072e+02   0.000000e+00   8.147125e+01  72158s
+ 1657111    1.7874072e+02   0.000000e+00   2.205471e+02  72215s
+ 1657221    1.7874072e+02   0.000000e+00   8.590964e+01  72275s
+ 1657331    1.7874072e+02   0.000000e+00   9.030160e+01  72333s
+ 1657441    1.7874072e+02   0.000000e+00   9.025548e+01  72390s
+ 1657541    1.7874072e+02   0.000000e+00   4.310836e+02  72446s
+ 1657641    1.7874072e+02   0.000000e+00   5.224619e+02  72502s
+ 1657751    1.7874072e+02   0.000000e+00   3.472693e+02  72562s
+ 1657851    1.7874072e+02   0.000000e+00   3.428997e+02  72617s
+ 1657951    1.7874072e+02   0.000000e+00   1.151686e+02  72674s
+ 1658061    1.7874072e+02   0.000000e+00   5.253157e+01  72734s
+ 1658161    1.7874072e+02   0.000000e+00   6.624069e+01  72789s
+ 1658271    1.7874072e+02   0.000000e+00   1.057236e+02  72849s
+ 1658371    1.7874072e+02   0.000000e+00   1.800893e+02  72904s
+ 1658471    1.7874072e+02   0.000000e+00   1.743343e+02  72961s
+ 1658571    1.7874072e+02   0.000000e+00   5.133754e+01  73016s
+ 1658681    1.7874072e+02   0.000000e+00   8.904446e+01  73077s
+ 1658791    1.7874072e+02   0.000000e+00   2.947656e+02  73138s
+ 1658901    1.7874071e+02   0.000000e+00   3.848391e+01  73198s
+ 1659011    1.7874071e+02   0.000000e+00   3.758361e+01  73257s
+ 1659121    1.7874071e+02   0.000000e+00   2.573517e+01  73315s
+ 1659231    1.7874071e+02   0.000000e+00   1.850527e+01  73373s
+ 1659341    1.7874071e+02   0.000000e+00   2.044821e+01  73438s
+ 1659451    1.7874071e+02   0.000000e+00   1.691411e+01  73506s
+ 1659561    1.7874071e+02   0.000000e+00   1.691305e+01  73563s
+ 1659671    1.7874071e+02   0.000000e+00   1.691026e+01  73619s
+ 1659781    1.7874071e+02   0.000000e+00   1.690872e+01  73676s
+ 1659891    1.7874071e+02   0.000000e+00   5.381593e+01  73735s
+ 1659991    1.7874071e+02   0.000000e+00   1.537984e+01  73790s
+ 1660101    1.7874071e+02   0.000000e+00   1.596799e+01  73849s
+ 1660211    1.7874071e+02   0.000000e+00   1.311932e+01  73906s
+ 1660321    1.7874071e+02   0.000000e+00   4.658688e+01  73966s
+ 1660431    1.7874071e+02   0.000000e+00   1.775420e+01  74025s
+ 1660541    1.7874071e+02   0.000000e+00   3.814949e+01  74084s
+ 1660651    1.7874071e+02   0.000000e+00   2.470536e+01  74144s
+ 1660761    1.7874071e+02   0.000000e+00   3.611872e+01  74203s
+ 1660871    1.7874071e+02   0.000000e+00   8.949649e+01  74263s
+ 1660981    1.7874071e+02   0.000000e+00   3.472263e+01  74323s
+ 1661081    1.7874071e+02   0.000000e+00   7.982992e+01  74377s
+ 1661191    1.7874071e+02   0.000000e+00   1.631829e+02  74435s
+ 1661301    1.7874071e+02   0.000000e+00   4.714262e+01  74495s
+ 1661411    1.7874071e+02   0.000000e+00   2.404461e+01  74551s
+ 1661521    1.7874071e+02   0.000000e+00   8.136195e+01  74611s
+ 1661631    1.7874071e+02   0.000000e+00   3.282288e+01  74669s
+ 1661741    1.7874071e+02   0.000000e+00   1.306793e+02  74728s
+ 1661851    1.7874071e+02   0.000000e+00   1.181130e+02  74786s
+ 1661961    1.7874070e+02   0.000000e+00   3.743446e+01  74843s
+ 1662071    1.7874070e+02   0.000000e+00   5.627650e+01  74902s
+ 1662181    1.7874070e+02   0.000000e+00   1.084208e+02  74960s
+ 1662291    1.7874070e+02   0.000000e+00   3.063697e+02  75018s
+ 1662401    1.7874070e+02   0.000000e+00   7.088718e+02  75077s
+ 1662511    1.7874070e+02   0.000000e+00   2.384739e+02  75136s
+ 1662621    1.7874070e+02   0.000000e+00   2.349472e+03  75195s
+ 1662731    1.7874070e+02   0.000000e+00   4.098965e+01  75254s
+ 1662841    1.7874070e+02   0.000000e+00   2.363503e+01  75315s
+ 1662951    1.7874070e+02   0.000000e+00   5.996308e+01  75374s
+ 1663061    1.7874070e+02   0.000000e+00   3.039019e+01  75434s
+ 1663171    1.7874070e+02   0.000000e+00   5.531621e+01  75495s
+ 1663281    1.7874070e+02   0.000000e+00   3.583733e+01  75555s
+ 1663391    1.7874070e+02   0.000000e+00   3.137623e+02  75615s
+ 1663501    1.7874070e+02   0.000000e+00   8.181006e+01  75675s
+ 1663611    1.7874070e+02   0.000000e+00   4.604827e+02  75733s
+ 1663721    1.7874070e+02   0.000000e+00   1.094434e+02  75794s
+ 1663831    1.7874070e+02   0.000000e+00   4.831078e+02  75853s
+ 1663941    1.7874070e+02   0.000000e+00   8.146059e+02  75912s
+ 1664051    1.7874070e+02   0.000000e+00   7.510137e+01  75971s
+ 1664151    1.7874070e+02   0.000000e+00   8.043782e+02  76027s
+ 1664261    1.7874070e+02   0.000000e+00   1.893590e+01  76087s
+ 1664371    1.7874070e+02   0.000000e+00   5.059690e+01  76147s
+ 1664481    1.7874070e+02   0.000000e+00   7.802181e+01  76208s
+ 1664591    1.7874070e+02   0.000000e+00   7.374497e+01  76267s
+ 1664701    1.7874070e+02   0.000000e+00   7.497820e+01  76326s
+ 1664811    1.7874070e+02   0.000000e+00   4.042054e+01  76387s
+ 1664921    1.7874070e+02   0.000000e+00   1.505072e+02  76448s
+ 1665031    1.7874069e+02   0.000000e+00   3.553969e+01  76508s
+ 1665141    1.7874069e+02   0.000000e+00   2.226891e+02  76568s
+ 1665251    1.7874069e+02   0.000000e+00   3.124085e+02  76629s
+ 1665361    1.7874069e+02   0.000000e+00   9.913057e+01  76691s
+ 1665471    1.7874069e+02   0.000000e+00   1.084055e+02  76754s
+ 1665581    1.7874069e+02   0.000000e+00   7.561307e+02  76818s
+ 1665691    1.7874069e+02   0.000000e+00   2.485428e+02  76876s
+ 1665801    1.7874069e+02   0.000000e+00   2.492915e+02  76934s
+ 1665911    1.7874069e+02   0.000000e+00   2.347052e+02  76998s
+ 1666021    1.7874069e+02   0.000000e+00   2.135228e+02  77055s
+ 1666131    1.7874069e+02   0.000000e+00   3.724120e+02  77112s
+ 1666241    1.7874069e+02   0.000000e+00   6.718653e+01  77176s
+ 1666351    1.7874069e+02   0.000000e+00   3.319334e+02  77237s
+ 1666461    1.7874069e+02   0.000000e+00   9.156490e+02  77310s
+ 1666571    1.7874069e+02   0.000000e+00   7.544610e+02  77372s
+ 1666681    1.7874069e+02   0.000000e+00   7.191583e+02  77431s
+ 1666791    1.7874069e+02   0.000000e+00   2.218511e+02  77490s
+ 1666901    1.7874069e+02   0.000000e+00   4.727897e+02  77558s
+ 1667011    1.7874069e+02   0.000000e+00   1.373918e+02  77618s
+ 1667121    1.7874069e+02   0.000000e+00   4.380935e+02  77677s
+ 1667231    1.7874069e+02   0.000000e+00   4.209769e+02  77739s
+ 1667341    1.7874069e+02   0.000000e+00   4.315449e+02  77807s
+ 1667451    1.7874069e+02   0.000000e+00   4.255596e+02  77875s
+ 1667561    1.7874069e+02   0.000000e+00   3.782055e+02  77934s
+ 1667671    1.7874069e+02   0.000000e+00   4.160483e+02  77993s
+ 1667781    1.7874069e+02   0.000000e+00   2.385550e+02  78050s
+ 1667891    1.7874069e+02   0.000000e+00   1.573937e+02  78109s
+ 1668001    1.7874069e+02   0.000000e+00   3.771699e+02  78166s
+ 1668111    1.7874069e+02   0.000000e+00   5.632780e+02  78225s
+ 1668221    1.7874069e+02   0.000000e+00   8.982844e+02  78283s
+ 1668331    1.7874068e+02   0.000000e+00   1.051919e+03  78353s
+ 1668441    1.7874068e+02   0.000000e+00   1.586686e+02  78413s
+ 1668551    1.7874068e+02   0.000000e+00   6.350151e+02  78476s
+ 1668661    1.7874068e+02   0.000000e+00   6.356020e+02  78536s
+ 1668771    1.7874068e+02   0.000000e+00   1.788223e+02  78595s
+ 1668881    1.7874068e+02   0.000000e+00   6.653303e+02  78656s
+ 1668991    1.7874068e+02   0.000000e+00   5.570966e+01  78717s
+ 1669101    1.7874068e+02   0.000000e+00   7.102411e+01  78791s
+ 1669311    1.7874068e+02   0.000000e+00   1.336115e+02  78916s
+ 1669411    1.7874068e+02   0.000000e+00   3.437922e+02  78983s
+ 1669521    1.7874068e+02   0.000000e+00   3.979883e+01  79054s
+ 1669631    1.7874068e+02   0.000000e+00   2.172455e+02  79125s
+ 1669741    1.7874068e+02   0.000000e+00   2.168401e+02  79186s
+ 1669851    1.7874068e+02   0.000000e+00   2.171286e+02  79244s
+ 1669961    1.7874068e+02   0.000000e+00   9.180060e+01  79313s
+ 1670071    1.7874068e+02   0.000000e+00   2.803518e+02  79371s
+ 1670181    1.7874068e+02   0.000000e+00   2.740977e+02  79431s
+ 1670291    1.7874068e+02   0.000000e+00   2.839632e+02  79492s
+ 1670401    1.7874068e+02   0.000000e+00   4.778588e+01  79562s
+ 1670511    1.7874068e+02   0.000000e+00   1.358777e+02  79628s
+ 1670621    1.7874068e+02   0.000000e+00   4.910485e+02  79686s
+ 1670731    1.7874068e+02   0.000000e+00   1.194074e+02  79743s
+ 1670841    1.7874068e+02   0.000000e+00   7.889505e+01  79812s
+ 1670941    1.7874067e+02   0.000000e+00   1.218132e+02  79870s
+ 1671051    1.7874067e+02   0.000000e+00   1.147489e+02  79931s
+ 1671161    1.7874067e+02   0.000000e+00   2.182390e+02  79991s
+ 1671271    1.7874067e+02   0.000000e+00   5.603575e+01  80051s
+ 1671381    1.7874067e+02   0.000000e+00   1.427244e+02  80126s
+ 1671491    1.7874067e+02   0.000000e+00   1.310893e+02  80189s
+ 1671601    1.7874067e+02   0.000000e+00   1.163806e+02  80250s
+ 1671711    1.7874067e+02   0.000000e+00   1.137075e+02  80320s
+ 1671821    1.7874067e+02   0.000000e+00   1.133422e+02  80381s
+ 1671931    1.7874067e+02   0.000000e+00   1.197690e+02  80439s
+ 1672041    1.7874067e+02   0.000000e+00   1.674253e+02  80496s
+ 1672151    1.7874067e+02   0.000000e+00   9.615877e+01  80555s
+ 1672261    1.7874067e+02   0.000000e+00   1.043161e+02  80616s
+ 1672371    1.7874067e+02   0.000000e+00   1.298532e+02  80677s
+ 1672481    1.7874066e+02   0.000000e+00   5.482986e+02  80738s
+ 1672591    1.7874066e+02   0.000000e+00   2.121411e+02  80799s
+ 1672701    1.7874066e+02   0.000000e+00   1.986982e+02  80860s
+ 1672811    1.7874066e+02   0.000000e+00   3.046470e+02  80921s
+ 1672921    1.7874066e+02   0.000000e+00   2.156388e+02  80982s
+ 1673031    1.7874066e+02   0.000000e+00   8.506644e+02  81044s
+ 1673141    1.7874066e+02   0.000000e+00   1.580896e+02  81105s
+ 1673251    1.7874066e+02   0.000000e+00   1.600222e+02  81169s
+ 1673461    1.7874066e+02   0.000000e+00   1.597217e+02  81305s
+ 1673571    1.7874065e+02   0.000000e+00   1.263183e+02  81375s
+ 1673681    1.7874065e+02   0.000000e+00   9.584743e+01  81446s
+ 1673791    1.7874065e+02   0.000000e+00   2.719419e+02  81507s
+ 1673901    1.7874065e+02   0.000000e+00   2.613278e+02  81565s
+ 1674011    1.7874065e+02   0.000000e+00   2.610910e+02  81623s
+ 1674121    1.7874065e+02   0.000000e+00   2.610942e+02  81681s
+ 1674231    1.7874065e+02   0.000000e+00   2.610939e+02  81747s
+ 1674341    1.7874065e+02   0.000000e+00   2.663648e+02  81806s
+ 1674451    1.7874065e+02   0.000000e+00   2.598193e+02  81865s
+ 1674561    1.7874065e+02   0.000000e+00   2.662041e+02  81924s
+ 1674671    1.7874065e+02   0.000000e+00   9.534902e+02  81985s
+ 1674781    1.7874065e+02   0.000000e+00   2.009449e+03  82062s
+ 1674891    1.7874065e+02   0.000000e+00   4.502015e+02  82123s
+ 1675001    1.7874065e+02   0.000000e+00   5.348756e+01  82184s
+ 1675111    1.7874065e+02   0.000000e+00   8.315223e+02  82243s
+ 1675221    1.7874065e+02   0.000000e+00   5.665497e+01  82305s
+ 1675331    1.7874065e+02   0.000000e+00   7.754010e+02  82376s
+ 1675441    1.7874065e+02   0.000000e+00   1.066229e+02  82439s
+ 1675551    1.7874065e+02   0.000000e+00   6.652385e+02  82507s
+ 1675661    1.7874064e+02   0.000000e+00   1.041569e+03  82567s
+ 1675771    1.7874064e+02   0.000000e+00   5.967218e+02  82627s
+ 1675881    1.7874064e+02   0.000000e+00   4.780593e+01  82685s
+ 1675991    1.7874064e+02   0.000000e+00   1.654128e+03  82756s
+ 1676101    1.7874064e+02   0.000000e+00   9.835880e+02  82816s
+ 1676211    1.7874064e+02   0.000000e+00   9.782483e+02  82876s
+ 1676321    1.7874064e+02   0.000000e+00   1.132952e+03  82937s
+ 1676431    1.7874064e+02   0.000000e+00   9.627501e+02  82997s
+ 1676541    1.7874064e+02   0.000000e+00   8.871954e+01  83057s
+ 1676651    1.7874064e+02   0.000000e+00   1.129810e+02  83117s
+ 1676761    1.7874052e+02   0.000000e+00   1.655051e+02  83177s
+ 1676871    1.7874051e+02   0.000000e+00   5.890142e+01  83237s
+ 1676981    1.7874051e+02   0.000000e+00   4.214558e+02  83293s
+ 1677091    1.7874051e+02   0.000000e+00   8.491731e+01  83356s
+ 1677201    1.7874051e+02   0.000000e+00   6.450485e+01  83415s
+ 1677311    1.7874051e+02   0.000000e+00   4.619050e+01  83475s
+ 1677421    1.7874051e+02   0.000000e+00   1.277039e+03  83534s
+ 1677531    1.7874051e+02   0.000000e+00   4.159950e+02  83591s
+ 1677641    1.7874051e+02   0.000000e+00   2.966908e+01  83650s
+ 1677741    1.7874045e+02   0.000000e+00   4.881895e+02  83705s
+ 1677851    1.7874045e+02   0.000000e+00   9.624964e+01  83764s
+ 1677961    1.7874045e+02   0.000000e+00   1.274676e+02  83836s
+ 1678071    1.7874045e+02   0.000000e+00   8.076311e+02  83903s
+ 1678181    1.7874045e+02   0.000000e+00   1.940927e+02  83962s
+ 1678281    1.7874045e+02   0.000000e+00   4.348404e+02  84033s
+ 1678381    1.7874045e+02   0.000000e+00   7.062722e+01  84094s
+ 1678481    1.7874045e+02   0.000000e+00   7.427107e+01  84158s
+ 1678591    1.7874044e+02   0.000000e+00   5.680823e+01  84223s
+ 1678701    1.7874044e+02   0.000000e+00   5.001961e+02  84290s
+ 1678811    1.7874044e+02   0.000000e+00   5.245177e+01  84363s
+ 1678921    1.7874044e+02   0.000000e+00   1.048611e+02  84425s
+ 1679031    1.7874044e+02   0.000000e+00   6.050649e+01  84487s
+ 1679141    1.7874044e+02   0.000000e+00   7.784554e+01  84547s
+ 1679251    1.7874044e+02   0.000000e+00   3.006609e+01  84610s
+ 1679361    1.7874044e+02   0.000000e+00   2.179728e+02  84680s
+ 1679471    1.7874044e+02   0.000000e+00   2.376509e+02  84738s
+ 1679581    1.7874044e+02   0.000000e+00   2.285989e+02  84797s
+ 1679691    1.7874044e+02   0.000000e+00   1.930610e+02  84855s
+ 1679801    1.7874043e+02   0.000000e+00   3.046889e+02  84914s
+ 1679911    1.7874043e+02   0.000000e+00   3.077684e+02  84973s
+ 1680021    1.7874043e+02   0.000000e+00   6.172871e+02  85042s
+ 1680131    1.7874043e+02   0.000000e+00   3.085471e+02  85103s
+ 1680241    1.7874043e+02   0.000000e+00   1.226414e+02  85163s
+ 1680351    1.7874043e+02   0.000000e+00   6.147846e+02  85222s
+ 1680461    1.7874043e+02   0.000000e+00   8.587388e+01  85280s
+ 1680571    1.7874043e+02   0.000000e+00   1.435831e+02  85338s
+ 1680681    1.7874043e+02   0.000000e+00   1.270348e+02  85399s
+ 1680791    1.7874042e+02   0.000000e+00   1.155133e+02  85459s
+Crossover time: 83831.78 seconds (130439.32 work units)
+Crossover changed status from Optimal to Time Limit
+
+
+Root relaxation: time limit, 4896672 iterations, 84798.26 seconds (37294.19 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0          -    0               -   32.00000      -     - 85467s
+
+Explored 1 nodes (4896672 simplex iterations) in 85467.52 seconds (37894.05 work units)
+Thread count was 32 (of 128 available processors)
+
+Solution count 0
+
+Time limit reached
+Best objective -, best bound 3.200000000000e+01, gap -
+
+User-callback calls 161790, time in user-callback 0.89 sec

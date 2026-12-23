@@ -1,0 +1,62 @@
+{
+  "1G": {
+    "grids": {
+      "S0": "1-MV-semiurb--0-no_sw"
+    },
+    "profiles": {
+      "S2": "1-MV-semiurb--2-no_sw"
+    },
+    "node_ids": {
+      "S0": [
+        1,
+        117
+      ]
+    }
+  },
+  "2G": {
+    "grids": {
+      "S0": "1-MV-semiurb--0-no_sw",
+      "R0": "1-MV-rural--0-no_sw"
+    },
+    "profiles": {
+      "S2": "1-MV-semiurb--2-no_sw",
+      "R2": "1-MV-rural--2-no_sw"
+    },
+    "node_ids": {
+      "S0": [
+        1,
+        117
+      ],
+      "R0": [
+        357,
+        453
+      ]
+    }
+  },
+  "3G": {
+    "grids": {
+      "S0": "1-MV-semiurb--0-no_sw",
+      "R0": "1-MV-rural--0-no_sw",
+      "C0": "1-MV-comm--0-no_sw"
+    },
+    "profiles": {
+      "S2": "1-MV-semiurb--2-no_sw",
+      "R2": "1-MV-rural--2-no_sw",
+      "C2": "1-MV-comm--2-no_sw"
+    },
+    "node_ids": {
+      "S0": [
+        1,
+        117
+      ],
+      "R0": [
+        357,
+        453
+      ],
+      "C0": [
+        652,
+        758
+      ]
+    }
+  }
+}

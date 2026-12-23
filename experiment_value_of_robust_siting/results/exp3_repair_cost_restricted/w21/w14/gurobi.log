@@ -1,0 +1,91 @@
+
+Gurobi 13.0.2 (linux64) logging started Tue Dec  1 18:41:26 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3c__c14__320c9749a066/extensive/gurobi.log"
+Set parameter Threads to value 8
+Set parameter TimeLimit to value 3.4693435559771024e+03
+Set parameter InfUnbdInfo to value 1
+Set parameter DualReductions to value 0
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 8.10 (Green Obsidian)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3.4693435559771024e+03
+DualReductions  0
+InfUnbdInfo  1
+Threads  8
+
+Optimize a model with 358021 rows, 79359 columns and 819247 nonzeros (Min)
+Model fingerprint: 0x329ddc43
+Model has 117 linear objective coefficients
+Variable types: 79242 continuous, 117 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-09, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [6e-01, 1e+03]
+  RHS range        [9e-08, 2e+00]
+
+Presolve removed 275858 rows and 52618 columns
+Presolve time: 0.54s
+Presolved: 82163 rows, 26741 columns, 208746 nonzeros
+Variable types: 26715 continuous, 26 integer (0 binary)
+
+Deterministic concurrent LP optimizer: primal and dual simplex (primal and dual model)
+Showing primal log only...
+
+Root relaxation presolved: 60658 rows, 48244 columns, 187240 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+    9386    3.8534679e+03   5.751224e+00   5.006785e+09      5s
+   15223    8.5132911e+02   0.000000e+00   9.920888e+05     10s
+   19663    4.8536442e+02   0.000000e+00   4.097876e+05     15s
+   23513    3.3659377e+02   0.000000e+00   4.531940e+04     20s
+   27313    2.8103250e+02   0.000000e+00   1.747025e+04     25s
+   31163    2.4562525e+02   0.000000e+00   3.388841e+04     30s
+   34643    2.2653824e+02   0.000000e+00   1.274425e+04     35s
+   38143    2.1355657e+02   0.000000e+00   2.419977e+04     40s
+   41613    2.0406840e+02   0.000000e+00   5.345808e+04     45s
+   44353    1.8074542e+02   0.000000e+00   3.590100e+04     50s
+   47043    1.7215314e+02   0.000000e+00   7.489078e+04     55s
+   49653    1.6567869e+02   0.000000e+00   2.140806e+04     60s
+   52273    1.6160303e+02   0.000000e+00   4.737027e+03     65s
+   55093    1.5856547e+02   0.000000e+00   3.233422e+03     70s
+   58063    1.5721623e+02   0.000000e+00   2.336862e+03     75s
+   61276    1.5689537e+02   0.000000e+00   0.000000e+00     80s
+   61276    1.5689537e+02   0.000000e+00   0.000000e+00     80s
+Concurrent spin time: 5.07s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.568954e+02, 94700 iterations, 83.55 seconds (81.23 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  156.89537    0    4          -  156.89537      -     -   84s
+H    0     0                     160.0000000  156.89537  1.94%     -   84s
+     0     0  157.79250    0    2  160.00000  157.79250  1.38%     -   98s
+H    0     0                     159.0000000  157.79250  0.76%     -   98s
+     0     0  157.80374    0    3  159.00000  157.80374  0.75%     -   99s
+     0     0  157.80374    0    3  159.00000  157.80374  0.75%     -  100s
+     0     0  157.80374    0    3  159.00000  157.80374  0.75%     -  100s
+     0     2  157.80374    0    3  159.00000  157.80374  0.75%     -  120s
+*    6     3               2     158.0000000  157.82635  0.11%   591  123s
+
+Cutting planes:
+  Gomory: 2
+
+Explored 7 nodes (99433 simplex iterations) in 124.25 seconds (125.62 work units)
+Thread count was 8 (of 128 available processors)
+
+Solution count 4: 158 158 159 160 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.580000000000e+02, best bound 1.580000000000e+02, gap 0.0000%
+
+User-callback calls 18959, time in user-callback 1.18 sec

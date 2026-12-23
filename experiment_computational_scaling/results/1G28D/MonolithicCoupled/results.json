@@ -1,0 +1,164 @@
+{
+  "run_name": "gdss_S_d28_ext_u0",
+  "log_dir": "/path/to/original_codebase/all_logs/stochastic_siting_scaling_sweep/exp_2ext_u0_gdss_S_d28_ext_u0_20261124_184423",
+  "timestamp": "2026-11-25T18:42:25",
+  "objective_name": "storage",
+  "physics": "LinDistFlow_with_apparant_power",
+  "solve_method": "extensive",
+  "methods_run": [
+    "extensive"
+  ],
+  "termination_reason": "TIME_LIMIT",
+  "status": 9,
+  "objective": null,
+  "bound": 0.0,
+  "mip_gap": null,
+  "wall_time_s": 86274.476,
+  "runtime_s": 86191.7736890316,
+  "gamma_n": null,
+  "C_max": null,
+  "instance": {
+    "grids": [
+      "S0"
+    ],
+    "days": 28,
+    "day_indices": [
+      0,
+      9,
+      26,
+      35,
+      52,
+      61,
+      78,
+      87,
+      104,
+      113,
+      130,
+      139,
+      156,
+      165,
+      182,
+      191,
+      209,
+      217,
+      235,
+      243,
+      261,
+      269,
+      287,
+      295,
+      313,
+      322,
+      339,
+      348
+    ],
+    "n_timesteps": 672,
+    "n_scenarios": 4,
+    "scenario_subset": null,
+    "scenario_names": [
+      "grid=(S0)|load=nominal",
+      "grid=(S1)|load=nominal",
+      "grid=(S2)|load=nominal",
+      "grid=(S3)|load=nominal"
+    ],
+    "n_nodes": 117,
+    "n_candidate_nodes": 41,
+    "S_base_kW": 14846.71641050071,
+    "C_base_pu": 0.06735496067620211,
+    "C_base_kWh": 1000.0,
+    "max_units_total": null,
+    "max_units_per_node": 1000,
+    "use_continuous_sizes": false,
+    "merge_slackbusses": false,
+    "shrink_grid": false,
+    "zero_out_grid_capacitances": true,
+    "candidate_set": [
+      "branches",
+      "mid_series",
+      "leafs",
+      "source"
+    ],
+    "not_candidate_set": [],
+    "gamma_n_pinned": false,
+    "C_max_pinned_kWh": null,
+    "ell_bound_derivation": null,
+    "n_edges": 117
+  },
+  "resolved": {
+    "theta_floors": false,
+    "theta_floor_source": "solved",
+    "theta_ceilings": false,
+    "halffull_at_nth_index": 0,
+    "consider_full_horizon_limits_via_additional_soc_timestep": true,
+    "benders_link_soc_across_days": false,
+    "w_sites": 0.0,
+    "current_line_limits": {
+      "spec": "scale_existing_nominal_values=2_unscaled_slack_hops=2",
+      "method": "nominal_scale",
+      "num_cable_types": null,
+      "per_grid": null,
+      "slack_nodes_exclusive": false,
+      "yields_hard_limit": false,
+      "nominal_scales": [
+        2.0
+      ],
+      "unscaled_slack_hops": 2,
+      "hard_multiple": null
+    },
+    "node_voltage_limits": {
+      "spec": "fixed_deviation_pu=0.05",
+      "method": "fixed",
+      "num_node_types": null,
+      "per_grid": null,
+      "deviation_pu": 0.05,
+      "yields_hard_limit": false,
+      "measured_at_v_ref": 1.0,
+      "v_hard_bound_source": "physics"
+    },
+    "lindistflow_voltage_correction": {
+      "mode": "fixed_lower",
+      "delta_abs_v_fixed_pu": 0.0015
+    }
+  },
+  "physics_swaps": [],
+  "pathways": [
+    {
+      "name": "objective=storage",
+      "status": "kept",
+      "note": "storage-ratings-and-feasibility.md",
+      "cert": null,
+      "why": "feasibility form, minimizes units subject to every DECLARED rating at its soft value. No certification script. Benders converged on LinDistFlow; on DistFlow it found NO incumbent in 900 s on C0 x 1 day where the extensive model takes 12 s -- use the extensive model there"
+    },
+    {
+      "name": "physics.lindistflow_voltage_correction",
+      "status": "kept",
+      "note": "lindistflow-voltage-correction.md",
+      "cert": null,
+      "why": "shifts LinDistFlow's band by its voltage gap to DistFlow, measured STORAGE-FREE (per node on both sides, or as one max on the lower side only), so the fleet's own losses are not what it corrects for; and it moves the model toward the RADIAL DistFlow, not toward the AC load flow the band was calibrated on, which on C0/R0 sits above both. per_node_both_sides on C0 x 1 day: 4 units with or without it, and its upper shift loosens a limit already sound at every dispatch"
+    }
+  ],
+  "solves": {
+    "extensive": {
+      "wall_time_s": 86274.476,
+      "status": 9,
+      "status_name": "TIME_LIMIT",
+      "sol_count": 0,
+      "runtime_s": 86191.7736890316,
+      "objective": null,
+      "bound": 0.0,
+      "mip_gap": null,
+      "objective_components": {},
+      "work": 63110.53890256902,
+      "node_count": 1.0,
+      "iter_count": 2906255.0,
+      "bar_iter_count": 0.0,
+      "gamma_n": null,
+      "C_max": null
+    }
+  },
+  "stage_reached": "done",
+  "invalid_solves": {},
+  "post_solve": [],
+  "feasibility_check": null,
+  "error": null
+}

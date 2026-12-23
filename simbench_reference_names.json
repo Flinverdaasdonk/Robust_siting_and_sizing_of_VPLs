@@ -1,0 +1,52 @@
+{
+  "source": "https://simbench.de/en/download/datasets/",
+  "about": "Short names used in this repository and the SimBench codes they stand for. The number is the SimBench development stage: 0 = present day, 2 = day after tomorrow.",
+  "codes": {
+    "S0": "1-MV-semiurb--0-no_sw",
+    "S2": "1-MV-semiurb--2-no_sw",
+    "R0": "1-MV-rural--0-no_sw",
+    "R2": "1-MV-rural--2-no_sw",
+    "C0": "1-MV-comm--0-no_sw",
+    "C2": "1-MV-comm--2-no_sw"
+  },
+  "used_in": {
+    "experiment_value_of_robust_siting (exp0a, exp0b, exp1, exp2, exp3)": {
+      "grids": [
+        "S0"
+      ],
+      "profiles": [
+        "S2"
+      ]
+    },
+    "experiment_computational_scaling, cases 1G*": {
+      "grids": [
+        "S0"
+      ],
+      "profiles": [
+        "S2"
+      ]
+    },
+    "experiment_computational_scaling, cases 2G*": {
+      "grids": [
+        "S0",
+        "R0"
+      ],
+      "profiles": [
+        "S2",
+        "R2"
+      ]
+    },
+    "experiment_computational_scaling, cases 3G*": {
+      "grids": [
+        "S0",
+        "R0",
+        "C0"
+      ],
+      "profiles": [
+        "S2",
+        "R2",
+        "C2"
+      ]
+    }
+  }
+}

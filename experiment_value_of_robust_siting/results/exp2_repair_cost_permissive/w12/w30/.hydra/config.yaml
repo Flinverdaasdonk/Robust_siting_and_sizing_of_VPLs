@@ -1,0 +1,473 @@
+physics:
+  name: LinDistFlow_with_apparant_power
+  ensure_radial_grid: false
+  cycle_equations: linear_angle
+  phi_max: 0.174533
+  cycle_bound_multiple: null
+  v_squared_hard_lb: 0.5625
+  v_squared_hard_ub: 1.5625
+  lindistflow_voltage_correction: 0.0015_p.u.
+  apparent_power_facets: 16
+  approx_current_v_min: 0.95
+  apparent_power_limit_scale: 1.0
+  apparent_power_v_min: 0.95
+  include_cable_charging: false
+objective:
+  name: storage
+  C_base: 1000
+  max_units_per_node: 1000
+  max_units_total: null
+  verify_storage_siting: false
+  verify_storage_siting_detached: false
+  verify_on_continuously_coupled: false
+  verify_feasibility_via_pgm: false
+  use_soft_power_line_limits: null
+  use_current_line_limits: scale_existing_nominal_values=2_unscaled_slack_hops=2
+  use_node_voltage_limits: fixed_deviation_pu=0.05
+  weights:
+    w_sites: 0
+    w_voltage: 1
+    phase_one_slack_per_rating: grid_max
+    w_shedding: 0
+    w_loss: 0
+  use_continuous_sizes: false
+benders_callbacks:
+  name: benders_callbacks
+  root_node_cuts:
+    enabled: false
+    max_rounds: null
+  inout_cuts:
+    enabled: false
+    max_rounds: null
+    lam: 0.5
+  papadakos_cuts:
+    enabled: false
+    max_rounds: null
+    core_update: mean
+    core_weight: 0.5
+    core_alpha: 0.5
+extensive_callbacks:
+  name: extensive_callbacks
+  incumbent_log:
+    enabled: true
+    filename: incumbents.jsonl
+    record:
+      objective: true
+      best_objective: true
+      best_bound: true
+      runtime: true
+      work: true
+      gap: true
+solve:
+  scenarios:
+    provider: aoss.scenarios.providers.grid_and_load_scenarios
+    stable_merge_ids: true
+    nominal_grid_key: F
+    missing_line_rating: neighbor_max
+    use_stochastic_grids: true
+    use_stochastic_profiles: false
+    sub_grid_coupling: joint
+    grid_variants:
+      c00:
+        switching_state: c00
+        probability: 0.02631578947368421
+      c01:
+        switching_state: c01
+        probability: 0.02631578947368421
+      c02:
+        switching_state: c02
+        probability: 0.02631578947368421
+      c03:
+        switching_state: c03
+        probability: 0.02631578947368421
+      c04:
+        switching_state: c04
+        probability: 0.02631578947368421
+      c05:
+        switching_state: c05
+        probability: 0.02631578947368421
+      c06:
+        switching_state: c06
+        probability: 0.02631578947368421
+      c07:
+        switching_state: c07
+        probability: 0.02631578947368421
+      c08:
+        switching_state: c08
+        probability: 0.02631578947368421
+      c09:
+        switching_state: c09
+        probability: 0.02631578947368421
+      c10:
+        switching_state: c10
+        probability: 0.02631578947368421
+      c11:
+        switching_state: c11
+        probability: 0.02631578947368421
+      c12:
+        switching_state: c12
+        probability: 0.02631578947368421
+      c13:
+        switching_state: c13
+        probability: 0.02631578947368421
+      c14:
+        switching_state: c14
+        probability: 0.02631578947368421
+      c15:
+        switching_state: c15
+        probability: 0.02631578947368421
+      c16:
+        switching_state: c16
+        probability: 0.02631578947368421
+      c17:
+        switching_state: c17
+        probability: 0.02631578947368421
+      c18:
+        switching_state: c18
+        probability: 0.02631578947368421
+      c19:
+        switching_state: c19
+        probability: 0.02631578947368421
+      c20:
+        switching_state: c20
+        probability: 0.02631578947368421
+      c21:
+        switching_state: c21
+        probability: 0.02631578947368421
+      c22:
+        switching_state: c22
+        probability: 0.02631578947368421
+      c23:
+        switching_state: c23
+        probability: 0.02631578947368421
+      c24:
+        switching_state: c24
+        probability: 0.02631578947368421
+      c25:
+        switching_state: c25
+        probability: 0.02631578947368421
+      c26:
+        switching_state: c26
+        probability: 0.02631578947368421
+      c27:
+        switching_state: c27
+        probability: 0.02631578947368421
+      c28:
+        switching_state: c28
+        probability: 0.02631578947368421
+      c29:
+        switching_state: c29
+        probability: 0.02631578947368421
+      c30:
+        switching_state: c30
+        probability: 0.02631578947368421
+      c31:
+        switching_state: c31
+        probability: 0.02631578947368421
+      c32:
+        switching_state: c32
+        probability: 0.02631578947368421
+      c33:
+        switching_state: c33
+        probability: 0.02631578947368421
+      c34:
+        switching_state: c34
+        probability: 0.02631578947368421
+      c35:
+        switching_state: c35
+        probability: 0.02631578947368421
+      c36:
+        switching_state: c36
+        probability: 0.02631578947368421
+      F:
+        switching_state: F
+        probability: 0.02631578947368421
+  switching_states:
+    S0:
+      c00: []
+      c01:
+      - 22-87
+      c02:
+      - 113-14
+      - 67-76
+      c03:
+      - 62-58
+      - 101-38
+      c04:
+      - 62-58
+      - 102-26
+      c05:
+      - 58-117
+      - 22-87
+      c06:
+      - 101-38
+      - 96-47
+      c07:
+      - 62-58
+      - 58-117
+      c08:
+      - 113-14
+      - 22-87
+      c09:
+      - 113-14
+      - 102-26
+      c10:
+      - 102-26
+      c11:
+      - 96-47
+      c12:
+      - 62-58
+      - 113-14
+      c13:
+      - 113-14
+      - 101-38
+      c14:
+      - 58-117
+      - 102-26
+      c15:
+      - 22-87
+      - 67-76
+      c16:
+      - 58-117
+      - 101-38
+      c17:
+      - 22-87
+      - 102-26
+      c18:
+      - 58-117
+      - 96-47
+      c19:
+      - 22-87
+      - 96-47
+      c20:
+      - 101-38
+      c21:
+      - 58-117
+      - 67-76
+      c22:
+      - 62-58
+      - 22-87
+      c23:
+      - 62-58
+      - 96-47
+      c24:
+      - 67-76
+      c25:
+      - 22-87
+      - 101-38
+      c26:
+      - 67-76
+      - 101-38
+      c27:
+      - 58-117
+      c28:
+      - 102-26
+      - 101-38
+      c29:
+      - 62-58
+      c30:
+      - 67-76
+      - 96-47
+      c31:
+      - 58-117
+      - 113-14
+      c32:
+      - 113-14
+      c33:
+      - 67-76
+      - 102-26
+      c34:
+      - 102-26
+      - 96-47
+      c35:
+      - 113-14
+      - 96-47
+      c36:
+      - 62-58
+      - 67-76
+      F:
+      - 14-113
+      - 22-87
+      - 26-102
+      - 38-101
+      - 47-96
+      - 58-62
+      - 58-117
+      - 67-76
+  grid_names:
+  - S0
+  days: 0
+  day_indices:
+  - 48
+  - 105
+  - 206
+  - 253
+  every_nth: 4
+  scale_p: 1
+  scale_q: 1
+  profile_version: 2
+  merge_slackbusses: false
+  shrink_grid: false
+  zero_out_grid_capacitances: true
+  grid_transform: null
+  candidate_set:
+  - 0
+  - 2
+  - 3
+  - 8
+  - 12
+  - 13
+  - 14
+  - 15
+  - 17
+  - 19
+  - 20
+  - 21
+  - 23
+  - 24
+  - 25
+  - 31
+  - 32
+  - 37
+  - 39
+  - 41
+  - 43
+  - 45
+  - 46
+  - 47
+  - 48
+  - 50
+  - 53
+  - 55
+  - 57
+  - 59
+  - 61
+  - 63
+  - 66
+  - 68
+  - 69
+  - 72
+  - 74
+  - 75
+  - 80
+  - 81
+  - 86
+  - 90
+  - 92
+  - 95
+  - 97
+  - 99
+  - 100
+  - 101
+  - 106
+  - 108
+  - 109
+  - 111
+  - 112
+  - 114
+  - 115
+  - 116
+  not_candidate_set: []
+  candidate_every_nth: 0
+  block:
+    r: 1
+    consider_full_horizon_limits_via_additional_soc_timestep: true
+    ignore_every_nth_timestep_in_objective: 0
+    halffull_at_nth_index: 0
+    uncouple_capacity_every_nth_timestep: 0
+    use_virtual_cable_constraint: true
+    shedding_hard_ub: null
+    storage_device_has_reactive_power: true
+    storage_inverter_facets: 8
+  stochastic_enabled: true
+  scenario_subset:
+  - 30
+  ood_scenarios: null
+  run_extensive: true
+  run_benders: false
+  pre_solve_feasibility_check: false
+  use_multiprocess: true
+  pool_stall_timeout_s: 3600
+  use_denoise_duals: false
+  storage_subproblem_robust_configs: null
+  n_workers: 8
+  time_limit: 3600
+  time_limit_margin: 120
+  extensive_gurobi_params: {}
+  fix_gamma_n: null
+  fix_C_max_kWh: null
+  gamma_n_starts: null
+  drop_costless_blocks:
+    enabled: false
+    tolerance: 1.0e-06
+    force_screen: false
+  benders_link_soc_across_days: true
+  partial_benders:
+    strategy: none
+    ids: []
+    score: solved_headroom
+    k_per_scenario: 1
+    unique_days: true
+    max_total_k: 1
+    weight_by_probability: true
+  theta_floors: false
+  theta_floor_source: solved
+  theta_ceilings: false
+  valid_inequalities:
+    enabled: false
+    families: auto
+    current_window_lengths:
+    - 1
+    - 2
+    - 4
+    - 8
+    - 24
+    max_rounds: 2
+    max_cuts_per_round: 2000
+    min_violation: 0.0001
+  check_socp_tightness: true
+  log_storage_schedules: true
+  post_benders_extensive_check: false
+  post_solve_redispatch:
+    enabled: false
+    time_limit: null
+    mip_gap: null
+  post_solve_pgm_objective_run:
+    enabled: false
+    zero_out_grid_capacitances: true
+  post_solve_exact_meshed_DistFlow_run:
+    enabled: false
+    time_limit: 1800
+    mip_gap: null
+    warm_start: pgm
+    improve_start_fraction: 0.3
+  min_gamma_n:
+    '0': 73
+    '2': 9
+    '3': 11
+    '8': 1
+    '12': 8
+    '13': 1
+    '25': 2
+    '37': 3
+    '41': 1
+    '46': 3
+    '57': 3
+    '61': 1
+    '63': 1
+    '69': 3
+    '72': 1
+    '75': 2
+    '86': 3
+    '92': 3
+    '97': 1
+    '99': 2
+    '100': 3
+    '101': 4
+    '106': 4
+    '111': 3
+    '114': 1
+experiment:
+  name: tie_robustness_3b_c30
+  max_log_file_size_mb: 100
+  log_retention: all

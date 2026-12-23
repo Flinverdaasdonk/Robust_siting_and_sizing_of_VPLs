@@ -1,0 +1,79 @@
+
+Gurobi 13.0.2 (linux64) logging started Tue Dec  1 13:10:00 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3c__c33__1abe5c38080c/extensive/gurobi.log"
+Set parameter Threads to value 8
+Set parameter TimeLimit to value 3.4692920637959614e+03
+Set parameter InfUnbdInfo to value 1
+Set parameter DualReductions to value 0
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 9.8 (Blue Onyx)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 8 threads
+
+Non-default parameters:
+TimeLimit  3.4692920637959614e+03
+DualReductions  0
+InfUnbdInfo  1
+Threads  8
+
+Optimize a model with 356783 rows, 79359 columns and 814265 nonzeros (Min)
+Model fingerprint: 0x246e2758
+Model has 117 linear objective coefficients
+Variable types: 79242 continuous, 117 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [2e-09, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [6e-01, 1e+03]
+  RHS range        [9e-08, 2e+00]
+
+Presolve removed 300384 rows and 57343 columns
+Presolve time: 0.24s
+Presolved: 56399 rows, 22016 columns, 144958 nonzeros
+Variable types: 22000 continuous, 16 integer (0 binary)
+Performing another presolve...
+Presolve removed 235 rows and 0 columns
+Presolve time: 0.14s
+
+Deterministic concurrent LP optimizer: primal and dual simplex (primal and dual model)
+Showing primal log only...
+
+Root relaxation presolved: 40804 rows, 37376 columns, 128925 nonzeros
+
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+   14305    2.4773711e+02   0.000000e+00   1.136397e+04      5s
+Concurrent spin time: 0.02s
+
+Solved with dual simplex
+
+Root relaxation: objective 1.588927e+02, 35952 iterations, 9.16 seconds (9.62 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  158.89267    0    2          -  158.89267      -     -    9s
+H    0     0                    2143.0000000  158.89267  92.6%     -   10s
+H    0     0                    2142.0000000  158.89267  92.6%     -   10s
+H    0     0                     160.0000000  158.89267  0.69%     -   10s
+     0     0  158.93861    0    2  160.00000  158.93861  0.66%     -   11s
+     0     0  158.94599    0    2  160.00000  158.94599  0.66%     -   12s
+     0     0  158.94599    0    2  160.00000  158.94599  0.66%     -   12s
+     0     0  158.94599    0    2  160.00000  158.94599  0.66%     -   12s
+     0     2  158.94599    0    2  160.00000  158.94599  0.66%     -   12s
+     5     0 infeasible    3       160.00000  158.95688  0.65%  5689   18s
+
+Cutting planes:
+  Gomory: 2
+
+Explored 7 nodes (64644 simplex iterations) in 18.56 seconds (28.71 work units)
+Thread count was 8 (of 128 available processors)
+
+Solution count 4: 160 160 2142 2143 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.600000000000e+02, best bound 1.600000000000e+02, gap 0.0000%
+
+User-callback calls 1761, time in user-callback 0.06 sec

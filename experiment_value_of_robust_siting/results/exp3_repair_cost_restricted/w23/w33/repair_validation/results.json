@@ -1,0 +1,212 @@
+{
+  "run_name": "tie_robustness_3c_c33",
+  "log_dir": "/path/to/original_codebase/all_logs/tie_campaign_chained/tasks/3c__c33__05b4ec559e67/repair_validation",
+  "timestamp": "2026-12-01T19:23:27",
+  "objective_name": "storage",
+  "physics": "LinDistFlow_with_apparant_power",
+  "solve_method": "benders_evaluation",
+  "methods_run": [],
+  "termination_reason": "OPTIMAL",
+  "status": null,
+  "objective": null,
+  "bound": null,
+  "mip_gap": null,
+  "wall_time_s": 397.3390961550176,
+  "runtime_s": null,
+  "gamma_n": null,
+  "C_max": null,
+  "instance": {
+    "grids": [
+      "S0"
+    ],
+    "days": 4,
+    "day_indices": [
+      48,
+      105,
+      206,
+      253
+    ],
+    "n_timesteps": 96,
+    "n_scenarios": 1,
+    "scenario_subset": [
+      33
+    ],
+    "scenario_names": [
+      "grid=(c33)|load=nominal"
+    ],
+    "n_nodes": 117,
+    "n_candidate_nodes": 29,
+    "S_base_kW": 17173.631251911138,
+    "C_base_pu": 0.05822880352626162,
+    "C_base_kWh": 1000.0,
+    "max_units_total": null,
+    "max_units_per_node": 1000,
+    "use_continuous_sizes": false,
+    "merge_slackbusses": false,
+    "shrink_grid": false,
+    "zero_out_grid_capacitances": true,
+    "candidate_set": [
+      0,
+      2,
+      3,
+      8,
+      12,
+      14,
+      17,
+      19,
+      20,
+      23,
+      25,
+      37,
+      41,
+      43,
+      46,
+      48,
+      55,
+      61,
+      66,
+      68,
+      69,
+      74,
+      75,
+      86,
+      99,
+      100,
+      101,
+      114,
+      115
+    ],
+    "not_candidate_set": [],
+    "gamma_n_pinned": true,
+    "C_max_pinned_kWh": null,
+    "ell_bound_derivation": null,
+    "n_edges": 119
+  },
+  "resolved": {
+    "theta_floors": false,
+    "theta_floor_source": "solved",
+    "theta_ceilings": false,
+    "halffull_at_nth_index": 0,
+    "consider_full_horizon_limits_via_additional_soc_timestep": true,
+    "benders_link_soc_across_days": true,
+    "w_sites": 0.0,
+    "current_line_limits": {
+      "spec": "scale_existing_nominal_values=2_unscaled_slack_hops=2",
+      "method": "nominal_scale",
+      "num_cable_types": null,
+      "per_grid": null,
+      "slack_nodes_exclusive": false,
+      "yields_hard_limit": false,
+      "nominal_scales": [
+        2.0
+      ],
+      "unscaled_slack_hops": 2,
+      "hard_multiple": null
+    },
+    "node_voltage_limits": {
+      "spec": "fixed_deviation_pu=0.05",
+      "method": "fixed",
+      "num_node_types": null,
+      "per_grid": null,
+      "deviation_pu": 0.05,
+      "yields_hard_limit": false,
+      "measured_at_v_ref": 1.0,
+      "v_hard_bound_source": "physics"
+    },
+    "lindistflow_voltage_correction": {
+      "mode": "fixed_lower",
+      "delta_abs_v_fixed_pu": 0.0015
+    }
+  },
+  "physics_swaps": [],
+  "pathways": [
+    {
+      "name": "objective=storage",
+      "status": "kept",
+      "note": "storage-ratings-and-feasibility.md",
+      "cert": null,
+      "why": "feasibility form, minimizes units subject to every DECLARED rating at its soft value. No certification script. Benders converged on LinDistFlow; on DistFlow it found NO incumbent in 900 s on C0 x 1 day where the extensive model takes 12 s -- use the extensive model there"
+    },
+    {
+      "name": "physics.lindistflow_voltage_correction",
+      "status": "kept",
+      "note": "lindistflow-voltage-correction.md",
+      "cert": null,
+      "why": "shifts LinDistFlow's band by its voltage gap to DistFlow, measured STORAGE-FREE (per node on both sides, or as one max on the lower side only), so the fleet's own losses are not what it corrects for; and it moves the model toward the RADIAL DistFlow, not toward the AC load flow the band was calibrated on, which on C0/R0 sits above both. per_node_both_sides on C0 x 1 day: 4 units with or without it, and its upper shift loosens a limit already sound at every dispatch"
+    },
+    {
+      "name": "solve.benders_link_soc_across_days",
+      "status": "kept",
+      "note": "benders-soc-linking.md",
+      "cert": "soc_linking_equivalence.py",
+      "why": "chains each scenario's Benders days through continuous first-stage SOC_link variables, so Benders decomposes the CHAINED extensive model exactly. The master learns the links through cuts only: more candidates per siting, and a forced SoC transfer can make a hard-boxed subproblem INFEASIBLE (a loud failure, not a wrong answer)"
+    }
+  ],
+  "solves": {},
+  "stage_reached": "done",
+  "invalid_solves": {},
+  "post_solve": [],
+  "feasibility_check": null,
+  "error": null,
+  "siting_evaluation": {
+    "method": "subproblems",
+    "objective_name": "storage",
+    "gamma_n_per_node": {
+      "0": 73,
+      "2": 8,
+      "3": 7,
+      "8": 1,
+      "12": 3,
+      "14": 3,
+      "17": 1,
+      "19": 2,
+      "20": 3,
+      "23": 3,
+      "25": 3,
+      "37": 3,
+      "41": 2,
+      "43": 1,
+      "46": 4,
+      "48": 3,
+      "55": 3,
+      "61": 5,
+      "66": 2,
+      "68": 1,
+      "69": 1,
+      "74": 1,
+      "75": 3,
+      "86": 3,
+      "99": 5,
+      "100": 4,
+      "101": 22,
+      "114": 2,
+      "115": 2
+    },
+    "total_units": 174,
+    "all_optimal": true,
+    "total": 0.0,
+    "weighted_total": 0.0,
+    "components": {
+      "apparent_power_objective": 0.0,
+      "voltage_objective": 0.0
+    },
+    "components_unit": "fraction_of_grid_max_rating",
+    "horizon": "chained",
+    "n_subproblems": 1,
+    "n_violated_subproblems": 0,
+    "tolerance": 1e-06,
+    "per_subproblem": [
+      {
+        "idx": 0,
+        "label": "grid=(c33)|load=nominal/chained",
+        "status": 2,
+        "obj": 0.0,
+        "objectives": {
+          "apparent_power_objective": 0.0,
+          "voltage_objective": 0.0
+        }
+      }
+    ],
+    "wall_s": 397.326
+  }
+}

@@ -1,0 +1,85 @@
+
+Gurobi 13.0.2 (linux64) logging started Thu Nov 26 08:59:12 2026
+
+Set parameter LogFile to value "/path/to/original_codebase/all_logs/stochastic_siting_scaling_sweep/exp_3benders_gdss_linksoc_S_d42_benders_20261126_085902/benders/gurobi.log"
+Set parameter TimeLimit to value 2.5900225581175997e+05
+Gurobi Optimizer version 13.0.2 build v13.0.2rc1 (linux64 - "Rocky Linux 8.10 (Green Obsidian)")
+
+CPU model: AMD EPYC 9354 32-Core Processor, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 64 physical cores, 128 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  2.5900225581175997e+05
+LazyConstraints  1
+
+Optimize a model with 19541 rows, 19590 columns and 76126 nonzeros (Min)
+Model fingerprint: 0x96cd23c8
+Model has 117 linear objective coefficients
+Variable types: 19473 continuous, 117 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [7e-02, 1e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+03, 1e+03]
+  RHS range        [0e+00, 0e+00]
+
+Presolve removed 12657 rows and 12657 columns
+Presolve time: 0.02s
+Presolved: 6884 rows, 6933 columns, 26568 nonzeros
+Variable types: 6892 continuous, 41 integer (0 binary)
+
+Root simplex log...
+
+Iteration    Objective       Primal Inf.    Dual Inf.      Time
+       0    0.0000000e+00   9.889778e-01   0.000000e+00    127s
+    9411    9.6296218e+00   0.000000e+00   0.000000e+00    127s
+
+Root relaxation: objective 9.629622e+00, 9411 iterations, 0.08 seconds (0.18 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    9.62962    0    1          -    9.62962      -     -  126s
+     0     0    9.62962    0    1          -    9.62962      -     -  142s
+     0     0    9.62962    0    1          -    9.62962      -     -  148s
+     0     0   28.72579    0    4          -   28.72579      -     -  160s
+     0     0   28.72580    0    5          -   28.72580      -     -  160s
+     0     0   28.72581    0    4          -   28.72581      -     -  186s
+     0     0   28.72619    0    6          -   28.72619      -     -  186s
+     0     0   28.72619    0    5          -   28.72619      -     -  190s
+     0     0   38.76304    0    7          -   38.76304      -     -  190s
+     0     0   44.53135    0    8          -   44.53135      -     -  199s
+     0     0   44.54095    0    8          -   44.54095      -     -  206s
+     0     0   51.89232    0    9          -   51.89232      -     -  206s
+     0     0   51.91993    0   10          -   51.91993      -     -  213s
+     0     0   51.94448    0    9          -   51.94448      -     -  213s
+     0     0   51.94448    0    9          -   51.94448      -     -  213s
+     0     0   55.22523    0    8          -   55.22523      -     -  213s
+     0     0   55.22956    0    8          -   55.22956      -     -  219s
+     0     0   55.80044    0    9          -   55.80044      -     -  219s
+     0     0   64.36992    0   10          -   64.36992      -     -  223s
+     0     0   64.37578    0   10          -   64.37578      -     -  237s
+     0     0   78.65017    0    9          -   78.65017      -     -  237s
+     0     0   78.68181    0    9          -   78.68181      -     -  237s
+     0     0   79.14514    0    9          -   79.14514      -     -  237s
+     0     0   79.16197    0    9          -   79.16197      -     -  243s
+     0     0   79.17539    0   13          -   79.17539      -     -  243s
+     0     0   79.17539    0   13          -   79.17539      -     -  243s
+     0     2   79.17539    0   13          -   79.17539      -     -  245s
+     1     4   93.99196    1    5          -   79.18248      -   432  256s
+     7    16   93.99235    3    5          -   93.99206      -   208  261s
+    31    58   93.99292    5    3          -   93.99272      -   102  269s
+H   32    58                      95.0000000   93.99272  1.06%  99.0  271s
+H   43    46                      94.0000000   93.99272  0.01%   341  272s
+
+Cutting planes:
+  MIR: 6
+
+Explored 63 nodes (39716 simplex iterations) in 272.79 seconds (1.53 work units)
+Thread count was 32 (of 128 available processors)
+
+Solution count 2: 94 95 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 9.400000000000e+01, best bound 9.400000000000e+01, gap 0.0000%
+
+User-callback calls 805, time in user-callback 271.60 sec
